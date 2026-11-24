@@ -1,0 +1,50 @@
+{
+  "source": "housing",
+  "rows": 6137,
+  "columns": [
+    "lad_code",
+    "lad_code_original",
+    "lad_name",
+    "region_or_country_name",
+    "financial_year",
+    "year",
+    "housebuilding_completions",
+    "suppression_flag",
+    "revised"
+  ],
+  "sha256": "6e6dd2fa530a783c45c1cfe1416e8a31979469f74c7e60b11d2406f829286e00",
+  "data_kind": "observed",
+  "input_path": "ons_sources/housebuilding_completions.csv",
+  "validation": {
+    "valid_schema": true,
+    "source": "housing",
+    "rows": 6137,
+    "verification": "Single-table schema only. Counting-unit declarations, source semantics, geography and cross-table coverage still require full validate; this does not establish reproduction."
+  },
+  "provenance": {
+    "parser": "smc_index.source_parsers / housing",
+    "official_sources": {
+      "housing_2026": {
+        "id": "housing_2026",
+        "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/housing/datasets/housebuildingukpermanentdwellingsstartedandcompletedbylocalauthority/financialyearendingmarch2026/uklahousebuilding.xlsx",
+        "filename": "housing_2026.xlsx",
+        "vintage": "Financial year ending March 2026",
+        "profiles": [
+          "housing"
+        ],
+        "landing_page": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/housebuildingukpermanentdwellingsstartedandcompletedbylocalauthority",
+        "expected_sha256": "8d650980b28dcddc23f09829812605a3de6747a280097e475a94f32f9cfe5994",
+        "archive_status": "No matching archived release URL verified on 22 November 2026; preserve original downloads and require the unchanged SHA-256.",
+        "final_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/housing/datasets/housebuildingukpermanentdwellingsstartedandcompletedbylocalauthority/financialyearendingmarch2026/uklahousebuilding.xlsx",
+        "retrieved_at_utc": "2026-11-22T09:45:42.325052+00:00",
+        "bytes": 123509,
+        "sha256": "8d650980b28dcddc23f09829812605a3de6747a280097e475a94f32f9cfe5994",
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=utf-8"
+      }
+    },
+    "rules": "UK_Completions; ending financial year; [low]=0, [x]=missing, [r]=revision flag; explicit code bridge.",
+    "benchmark_observations_used": false
+  },
+  "status": "Prepared official-source input for public release; distinct from original accepted historical data",
+  "raw_archive_note": "Original source downloads are archived separately, identified by their recorded URLs and checksums; raw workbooks are not bundled."
+}

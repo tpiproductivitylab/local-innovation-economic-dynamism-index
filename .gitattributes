@@ -1,0 +1,2 @@
+* text=auto eol=lf
+data/public_inputs/official-20261122/**/*.csv -text

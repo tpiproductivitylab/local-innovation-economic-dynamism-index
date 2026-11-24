@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smc-dynamism-index"
+version = "0.1.0"
+description = "Local Innovation and Economic Dynamism Index calculation and data preparation"
+authors = [
+  {name = "Alfonso Silva-Ruiz"},
+  {name = "Ming-Wei Hsu"},
+]
+maintainers = [
+  {name = "Ming-Wei Hsu", email = "ming-wei.hsu@manchester.ac.uk"},
+]
+license-files = ["LICENSE"]
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "numpy==2.4.2",
+  "pandas==3.0.0",
+  "matplotlib==3.10.8",
+  "scipy==1.17.0",
+  "openpyxl==3.1.5",
+  "xlrd==2.0.2",
+]
+
+[project.scripts]
+smc-index = "smc_index.cli:main"
+
+[tool.setuptools]
+packages = ["smc_index"]
+
+[tool.setuptools.package-data]
+smc_index = ["resources/*.json", "resources/*.csv", "resources/releases/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

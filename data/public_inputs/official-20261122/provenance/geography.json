@@ -1,0 +1,18 @@
+{
+  "source": "geography",
+  "data_kind": "observed",
+  "sha256": "7d5c12437bcf75e901ca5b735eecbe21349f9c3c6520b9840e23a43812370453",
+  "input_path": "geo_sources/ITL_dict_2023.csv",
+  "provenance_status": "Project-supplied lookup derived from geographical data; exact original official download version is not recorded in this repository.",
+  "vintage_description": "2023 LAD/name/ITL dictionary",
+  "content_treatment": "Copied unchanged; no code, name, population or membership edits.",
+  "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+  "probable_ons_sources": [
+    {
+      "description": "Possible historical ONS source: April 2023 LAD to January 2021 ITL lookup",
+      "url": "https://www.data.gov.uk/dataset/e3a0a920-d0e0-49c0-b030-9db882eca78f/local-authority-district-april-2023-to-lau1-to-itl3-to-itl2-to-itl1-january-2021-lookup-in-the-"
+    }
+  ],
+  "source_identification_status": "Current best-supported identifications, subject to William Sarsfield's confirmation; not a confirmed preparation history or exact original download edition.",
+  "ons_attribution": "Source: Office for National Statistics. Contains public sector information licensed under the Open Government Licence v3.0, subject to individual dataset terms and exceptions; catalogue entries do not specify a dataset licence."
+}

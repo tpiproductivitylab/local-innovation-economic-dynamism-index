@@ -1,0 +1,844 @@
+{
+  "schema_version": 1,
+  "description": "CSV table contract; column schemas interpreted by smc_index.validation. Extra provenance columns are permitted.",
+  "tables": {
+    "business": {
+      "path": "ons_sources/business_demography.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "lad_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "date": {
+          "type": "date",
+          "nullable": false
+        },
+        "count_new_business": {
+          "type": "number",
+          "nullable": false,
+          "unit": "enterprises"
+        },
+        "count_death_business": {
+          "type": "number",
+          "nullable": false,
+          "unit": "enterprises"
+        },
+        "count_active_business": {
+          "type": "number",
+          "nullable": false,
+          "unit": "enterprises"
+        },
+        "count_highgrowth_business": {
+          "type": "number",
+          "nullable": false,
+          "unit": "enterprises"
+        },
+        "per_new_business": {
+          "type": "number",
+          "nullable": false,
+          "unit": "percent"
+        },
+        "per_death_business": {
+          "type": "number",
+          "nullable": false,
+          "unit": "percent"
+        },
+        "per_highgrowth_business": {
+          "type": "number",
+          "nullable": false,
+          "unit": "per_1000_active_enterprises"
+        },
+        "business_density": {
+          "type": "number",
+          "nullable": false,
+          "unit": "active_enterprises_per_10000_residents"
+        }
+      },
+      "optional_retained_columns": [
+        "itl_level",
+        "itl_code",
+        "itl_name",
+        "lad_name"
+      ],
+      "unique_key": [
+        "lad_code",
+        "date"
+      ],
+      "required_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "inspected_years": [
+        2018,
+        2023
+      ],
+      "meaning": "ONS enterprise counts and accepted derived rates; retain the verified BCP 2019 correction.",
+      "counting_unit": "enterprises_and_rates",
+      "year_basis": "calendar_year",
+      "geography": "2023_LAD_internal",
+      "dense_required_domain": true,
+      "missing_policy": "Blank numeric values remain missing except the documented count-scaffold convention; never infer zero from unknown source coverage."
+    },
+    "productivity": {
+      "path": "ons_sources/labour_productivity_la.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "lad_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "date": {
+          "type": "date",
+          "nullable": false
+        },
+        "nominal_gvab_hour_smoothed": {
+          "type": "number",
+          "nullable": true,
+          "unit": "nominal_GBP_per_hour"
+        }
+      },
+      "optional_retained_columns": [
+        "itl_level",
+        "itl_code",
+        "itl_name",
+        "lad_name",
+        "nominal_gvab_filledjob_smoothed",
+        "prod_hours",
+        "prod_jobs"
+      ],
+      "unique_key": [
+        "lad_code",
+        "date"
+      ],
+      "required_years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "inspected_years": [
+        2002,
+        2023
+      ],
+      "meaning": "Supplied smoothed nominal GVA per hour, not real growth or filled-job productivity.",
+      "counting_unit": "nominal_GVA_per_hour",
+      "year_basis": "calendar_year",
+      "geography": "2023_LAD_internal",
+      "dense_required_domain": false,
+      "missing_policy": "Blank numeric values remain missing except the documented count-scaffold convention; never infer zero from unknown source coverage."
+    },
+    "earnings": {
+      "path": "ons_sources/nominal_wages.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "lad_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "date": {
+          "type": "date",
+          "nullable": false
+        },
+        "nominal_weekly_wage": {
+          "type": "number",
+          "nullable": true,
+          "unit": "nominal_GBP_per_week"
+        }
+      },
+      "optional_retained_columns": [
+        "itl_level",
+        "itl_code",
+        "itl_name",
+        "lad_name",
+        "real_weekly_wage"
+      ],
+      "unique_key": [
+        "lad_code",
+        "date"
+      ],
+      "required_years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "inspected_years": [
+        1997,
+        2024
+      ],
+      "meaning": "Workplace-based full-time median gross weekly pay; no inflation adjustment.",
+      "counting_unit": "nominal_weekly_pay",
+      "year_basis": "calendar_year",
+      "geography": "2023_LAD_internal",
+      "dense_required_domain": false,
+      "missing_policy": "Blank numeric values remain missing except the documented count-scaffold convention; never infer zero from unknown source coverage."
+    },
+    "population": {
+      "path": "ons_sources/population_estimates.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "lad_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "date": {
+          "type": "date",
+          "nullable": false
+        },
+        "all_ages_total": {
+          "type": "number",
+          "nullable": true,
+          "unit": "persons"
+        }
+      },
+      "optional_retained_columns": [
+        "itl_level",
+        "itl_code",
+        "itl_name",
+        "lad_name",
+        "aged_0_to_15_total",
+        "aged_16_to_64_total",
+        "aged_65_total",
+        "all_ages_male",
+        "aged_0_to_15_male",
+        "aged_16_to_64_male",
+        "aged_65_male",
+        "all_ages_female",
+        "aged_0_to_15_female",
+        "aged_16_to_64_female",
+        "aged_65_female"
+      ],
+      "unique_key": [
+        "lad_code",
+        "date"
+      ],
+      "required_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "inspected_years": [
+        1991,
+        2024
+      ],
+      "meaning": "All-age population; December date labels represent the source mid-year estimate.",
+      "counting_unit": "persons",
+      "year_basis": "mid_year_with_December_date_label",
+      "geography": "2023_LAD_internal",
+      "dense_required_domain": false,
+      "missing_policy": "Blank numeric values remain missing except the documented count-scaffold convention; never infer zero from unknown source coverage."
+    },
+    "geography": {
+      "path": "geo_sources/ITL_dict_2023.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "lad_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "lad_name": {
+          "type": "string",
+          "nullable": false
+        },
+        "itl_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "itl_level": {
+          "type": "string",
+          "nullable": false
+        },
+        "itl_name": {
+          "type": "string",
+          "nullable": false
+        }
+      },
+      "optional_retained_columns": [],
+      "unique_key": [
+        "lad_code",
+        "itl_code",
+        "itl_level"
+      ],
+      "required_years": [],
+      "inspected_years": null,
+      "meaning": "2023 internal LAD/name and ITL lookup, including legitimate multiple memberships.",
+      "counting_unit": "geographic_membership",
+      "year_basis": "lookup_vintage_2023",
+      "geography": "2023_LAD_internal",
+      "dense_required_domain": false,
+      "missing_policy": "Blank numeric values remain missing except the documented count-scaffold convention; never infer zero from unknown source coverage."
+    },
+    "business_2017": {
+      "path": "ons_sources/business_demography_active_business_2017_2023_lad.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "lad_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "year": {
+          "type": "integer",
+          "nullable": false,
+          "unit": "calendar_year"
+        },
+        "count_active_business": {
+          "type": "number",
+          "nullable": false,
+          "unit": "enterprises"
+        }
+      },
+      "optional_retained_columns": [
+        "lad_name",
+        "source_lad_codes",
+        "source_lad_names"
+      ],
+      "unique_key": [
+        "lad_code",
+        "year"
+      ],
+      "required_years": [
+        2017
+      ],
+      "inspected_years": [
+        2017,
+        2017
+      ],
+      "meaning": "ONS 2017 active-enterprise counts bridged to internal 2023 LADs for the patent denominator.",
+      "counting_unit": "enterprises",
+      "year_basis": "calendar_year",
+      "geography": "2023_LAD_internal",
+      "dense_required_domain": true,
+      "missing_policy": "Blank numeric values remain missing except the documented count-scaffold convention; never infer zero from unknown source coverage."
+    },
+    "housing": {
+      "path": "ons_sources/housebuilding_completions.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "lad_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "year": {
+          "type": "integer",
+          "nullable": false,
+          "unit": "calendar_year"
+        },
+        "financial_year": {
+          "type": "string",
+          "nullable": false
+        },
+        "housebuilding_completions": {
+          "type": "number",
+          "nullable": true,
+          "unit": "completed_dwellings"
+        },
+        "suppression_flag": {
+          "type": "string",
+          "nullable": true
+        }
+      },
+      "optional_retained_columns": [
+        "lad_code_original",
+        "lad_name",
+        "region_or_country_name",
+        "revised"
+      ],
+      "unique_key": [
+        "lad_code",
+        "year"
+      ],
+      "required_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "inspected_years": [
+        2010,
+        2026
+      ],
+      "meaning": "Dwelling completions, financial year assigned to ending year. [low] is zero; [x] is missing.",
+      "counting_unit": "completed_dwellings",
+      "year_basis": "financial_year_ending",
+      "geography": "2023_LAD_internal",
+      "dense_required_domain": false,
+      "missing_policy": "[low] means fewer than five dwellings and is treated as zero under the accepted convention; other published counts are rounded to the nearest ten. [x] remains missing. No statistical treatment is changed."
+    },
+    "migration": {
+      "path": "ons_sources/mye_components_uk_2011_2024.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "lad_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "year": {
+          "type": "integer",
+          "nullable": false,
+          "unit": "calendar_year"
+        },
+        "population": {
+          "type": "number",
+          "nullable": false,
+          "unit": "persons"
+        },
+        "internal_net": {
+          "type": "number",
+          "nullable": false,
+          "unit": "persons"
+        },
+        "international_net": {
+          "type": "number",
+          "nullable": false,
+          "unit": "persons"
+        }
+      },
+      "optional_retained_columns": [
+        "lad_name",
+        "country",
+        "births",
+        "deaths",
+        "natural_change",
+        "internal_in",
+        "internal_out",
+        "international_in",
+        "international_out",
+        "other_change"
+      ],
+      "unique_key": [
+        "lad_code",
+        "year"
+      ],
+      "required_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "inspected_years": [
+        2012,
+        2024
+      ],
+      "meaning": "Signed annual MYEB3 flows and matching source population on April 2023 boundaries.",
+      "counting_unit": "persons",
+      "year_basis": "mid_year_components",
+      "geography": "2023_LAD_internal",
+      "dense_required_domain": true,
+      "missing_policy": "Blank numeric values remain missing except the documented count-scaffold convention; never infer zero from unknown source coverage."
+    },
+    "nomis": {
+      "path": "ons_sources/nomis_aps_gb_2017_2023.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "lad_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "lad_name": {
+          "type": "string",
+          "nullable": false
+        },
+        "year": {
+          "type": "integer",
+          "nullable": false,
+          "unit": "calendar_year"
+        },
+        "date_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "date_name": {
+          "type": "string",
+          "nullable": false
+        },
+        "geography_type": {
+          "type": "string",
+          "nullable": false
+        },
+        "geography_typecode": {
+          "type": "string",
+          "nullable": false
+        },
+        "variable_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "variable_name": {
+          "type": "string",
+          "nullable": false
+        },
+        "source_classification": {
+          "type": "string",
+          "nullable": true
+        },
+        "measure_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "measure_name": {
+          "type": "string",
+          "nullable": false
+        },
+        "obs_value": {
+          "type": "number",
+          "nullable": true,
+          "unit": "percent"
+        },
+        "obs_status": {
+          "type": "string",
+          "nullable": false
+        },
+        "obs_status_name": {
+          "type": "string",
+          "nullable": false
+        },
+        "obs_conf": {
+          "type": "string",
+          "nullable": false
+        },
+        "obs_conf_name": {
+          "type": "string",
+          "nullable": false
+        },
+        "urn": {
+          "type": "string",
+          "nullable": false
+        }
+      },
+      "optional_retained_columns": [],
+      "unique_key": [
+        "lad_code",
+        "year",
+        "variable_code"
+      ],
+      "required_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "inspected_years": [
+        2017,
+        2023
+      ],
+      "meaning": "NM_17_5 measure 20599, variables 45/202/1207/111/290/1902, annual January-December. Status A only; preserve B/F/Q missing.",
+      "counting_unit": "percent",
+      "year_basis": "calendar_year",
+      "geography": "2023_GB_LAD_internal",
+      "dense_required_domain": false,
+      "missing_policy": "Blank numeric values remain missing except the documented count-scaffold convention; never infer zero from unknown source coverage."
+    },
+    "nisra": {
+      "path": "nisra_sources/nisra_lfs_ni_2017_2023.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "lad_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "lad_name": {
+          "type": "string",
+          "nullable": false
+        },
+        "year": {
+          "type": "integer",
+          "nullable": false,
+          "unit": "calendar_year"
+        },
+        "indicator": {
+          "type": "string",
+          "nullable": false
+        },
+        "value": {
+          "type": "number",
+          "nullable": true,
+          "unit": "percent"
+        },
+        "unit": {
+          "type": "string",
+          "nullable": false
+        },
+        "availability_status": {
+          "type": "string",
+          "nullable": false
+        },
+        "source": {
+          "type": "string",
+          "nullable": false
+        },
+        "source_url": {
+          "type": "string",
+          "nullable": false
+        },
+        "source_file": {
+          "type": "string",
+          "nullable": false
+        },
+        "sheet": {
+          "type": "string",
+          "nullable": false
+        },
+        "cell": {
+          "type": "string",
+          "nullable": true
+        },
+        "publication_date": {
+          "type": "string",
+          "nullable": false
+        },
+        "extraction_date": {
+          "type": "string",
+          "nullable": false
+        },
+        "reliability_flag": {
+          "type": "string",
+          "nullable": true
+        },
+        "qualification_framework": {
+          "type": "string",
+          "nullable": true
+        },
+        "source_header": {
+          "type": "string",
+          "nullable": false
+        },
+        "derivation": {
+          "type": "string",
+          "nullable": true
+        },
+        "methodological_notes": {
+          "type": "string",
+          "nullable": false
+        }
+      },
+      "optional_retained_columns": [],
+      "unique_key": [
+        "lad_code",
+        "year",
+        "indicator"
+      ],
+      "required_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "inspected_years": [
+        2017,
+        2023
+      ],
+      "meaning": "11 councils by 7 years by 5 measures; NI shaded values retained; 2017 part-time and 2022 youth unavailable.",
+      "counting_unit": "percent",
+      "year_basis": "calendar_year",
+      "geography": "NI_LGD_11",
+      "dense_required_domain": false,
+      "missing_policy": "Blank numeric values remain missing except the documented count-scaffold convention; never infer zero from unknown source coverage."
+    },
+    "patents": {
+      "path": "patent_sources/orbis_ip_patents_lad_year.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "lad_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "year": {
+          "type": "integer",
+          "nullable": false,
+          "unit": "calendar_year"
+        },
+        "fractional_patents": {
+          "type": "number",
+          "nullable": false,
+          "unit": "fractional_patent_publications"
+        }
+      },
+      "optional_retained_columns": [
+        "patent_applicant_rows",
+        "patent_publications"
+      ],
+      "unique_key": [
+        "lad_code",
+        "year"
+      ],
+      "required_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "inspected_years": [
+        2012,
+        2024
+      ],
+      "meaning": "Already allocated applicant/company-location patent-publication shares, by priority year; not families or inventions.",
+      "counting_unit": "fractional_patent_publications",
+      "year_basis": "priority_year",
+      "geography": "2023_LAD_internal",
+      "dense_required_domain": true,
+      "missing_policy": "Blank numeric values remain missing except the documented count-scaffold convention; never infer zero from unknown source coverage."
+    },
+    "grants": {
+      "path": "grant_sources/gtr_all_projects_fractional_participant_grants_lad_year.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "lad_code": {
+          "type": "string",
+          "nullable": false
+        },
+        "year": {
+          "type": "integer",
+          "nullable": false,
+          "unit": "calendar_year"
+        },
+        "fractional_grants": {
+          "type": "number",
+          "nullable": false,
+          "unit": "fractional_project_participant_counts"
+        }
+      },
+      "optional_retained_columns": [
+        "grant_spend",
+        "participant_awards",
+        "grant_projects",
+        "grant_organisations"
+      ],
+      "unique_key": [
+        "lad_code",
+        "year"
+      ],
+      "required_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "inspected_years": [
+        2006,
+        2031
+      ],
+      "meaning": "Already allocated supplied GtR project-participant counts, by project start year; not spend or whole awards per partner.",
+      "counting_unit": "fractional_project_participant_counts",
+      "year_basis": "project_start_calendar_year",
+      "geography": "2023_LAD_internal",
+      "dense_required_domain": true,
+      "missing_policy": "Blank numeric values remain missing except the documented count-scaffold convention; never infer zero from unknown source coverage."
+    },
+    "memberships": {
+      "path": "geo_sources/itlmapping_2025.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "columns": {
+        "la": {
+          "type": "string",
+          "nullable": false
+        },
+        "laname": {
+          "type": "string",
+          "nullable": false
+        },
+        "itl1": {
+          "type": "string",
+          "nullable": false
+        },
+        "itl1name": {
+          "type": "string",
+          "nullable": false
+        },
+        "itl3": {
+          "type": "string",
+          "nullable": false
+        },
+        "itl3name": {
+          "type": "string",
+          "nullable": false
+        },
+        "mca": {
+          "type": "string",
+          "nullable": true
+        },
+        "mcaname": {
+          "type": "string",
+          "nullable": true
+        }
+      },
+      "optional_retained_columns": [
+        "itl2",
+        "itl2name"
+      ],
+      "unique_key": [
+        "la",
+        "itl1",
+        "itl3",
+        "mca"
+      ],
+      "required_years": [],
+      "inspected_years": null,
+      "meaning": "2025 memberships; current Barnsley/Sheffield codes are bridged to internal codes. Retain accepted multiple ITL3 membership.",
+      "counting_unit": "geographic_membership",
+      "year_basis": "lookup_vintage_2025",
+      "geography": "2025_membership_to_internal_LAD_bridge",
+      "dense_required_domain": false,
+      "missing_policy": "Blank numeric values remain missing except the documented count-scaffold convention; never infer zero from unknown source coverage."
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "purpose": "Official-source snapshot included in the public input bundle; distinct from the original accepted historical release",
+  "data_kind": "observed",
+  "extracted_at": "2026-11-22T09:45:09.743539+00:00",
+  "source": "nisra",
+  "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+  "metadata": {
+    "source": "Northern Ireland Statistics and Research Agency Labour Force Survey",
+    "extraction_date": "2026-11-22",
+    "coverage_period": [
+      2017,
+      2023
+    ],
+    "coverage": {
+      "lad_count": 11,
+      "indicator_count": 5,
+      "matrix_row_count": 385,
+      "published_observation_count": 363,
+      "missing_observation_count": 22,
+      "by_indicator": {
+        "employment_rate": {
+          "published_observations": 77,
+          "missing_observations": 0,
+          "years_with_published_values": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ]
+        },
+        "part_time_employment_share": {
+          "published_observations": 66,
+          "missing_observations": 11,
+          "years_with_published_values": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ]
+        },
+        "youth_employment_rate": {
+          "published_observations": 66,
+          "missing_observations": 11,
+          "years_with_published_values": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2023
+          ]
+        },
+        "l4_quals_trend": {
+          "published_observations": 77,
+          "missing_observations": 0,
+          "years_with_published_values": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ]
+        },
+        "econ_inactivity_trend": {
+          "published_observations": 77,
+          "missing_observations": 0,
+          "years_with_published_values": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ]
+        }
+      }
+    },
+    "reliability_flags": {
+      "none": 338,
+      "small_sample_shaded": 25
+    },
+    "methodological_decisions": {
+      "historical_lgd_comparison": "The 2017-2023 economic activity, employment and Level 4+ cells in the 2009-2025 workbook exactly match the 2009-2023 workbook.",
+      "published_shaded_values": "Retained as numeric estimates; small-sample shading is recorded in reliability_flag.",
+      "missing_values": "Remain missing; no zero substitution, interpolation, extrapolation or Northern Ireland average substitution.",
+      "part_time_2017": "Missing because the available published percentage is not the required council-level ages 16-64 definition.",
+      "part_time_2020": "Published value retained despite its earlier survey-weight revision vintage.",
+      "youth_2022": "Missing because no matching LGD employment-rate series was published.",
+      "qualifications": "Published NVQ4+/RQF4+ series spliced without harmonisation; the 2022 classification break and misleading NVQ header are retained in metadata.",
+      "inactivity": "Calculated as 100 minus the ages 16-64 economic activity rate."
+    },
+    "cell_mappings": {
+      "employment_rate": "Annual LGD sheets 2017-2023, D23:D33 (header D22).",
+      "l4_quals_trend": "Annual LGD sheets 2017-2023, E23:E33 (header E22).",
+      "econ_inactivity_trend": "Annual LGD sheets 2017-2023, 100 minus C23:C33 (header C22).",
+      "part_time_employment_share": "Annual table 1.4: N11:N21 for 2018-2019; E23:E33 for 2020-2023.",
+      "youth_employment_rate": "2019 sub-population Age blocks for 2017-2018; TblLFS999 Employment B7:D17 for 2019-2021; 2023 annual table 1.10 H8:H18."
+    },
+    "source_files": {
+      "lfs_lgd_2009_2023.xlsx": {
+        "url": "https://www.nisra.gov.uk/system/files/statistics/LFS-LGD-2009-2023.xlsx",
+        "page_url": "https://www.nisra.gov.uk/publications/labour-force-survey-tables-local-government-districts-2009-2023",
+        "publication_date": "2024-07-09",
+        "byte_size": 85173,
+        "sha256": "ff452daafc4c1ea44f445fb9dfa808de4ebadd2fafaf4fe4a45fe4e5481a21f8"
+      },
+      "lfs_lgd_2009_2025.xlsx": {
+        "url": "https://www.nisra.gov.uk/system/files/statistics/2026-09/Labour%20Force%20Survey%20-%20Tables%20for%20Local%20Government%20Districts%202009%20to%202025.xlsx",
+        "page_url": "https://www.nisra.gov.uk/publications/labour-force-survey-tables-local-government-districts-2009-2025",
+        "publication_date": "2026-07-30",
+        "byte_size": 94476,
+        "sha256": "785d2ab228a87f7659279d3cc86611510d270dc6857fa5c6e0206672c78fdc58"
+      },
+      "labour_market_status_2017.xlsx": {
+        "url": "https://www.nisra.gov.uk/system/files/statistics/LFSAR-1-Labour-market-structure-2017.XLSX",
+        "page_url": "https://www.nisra.gov.uk/publications/annual-report-tables-2017",
+        "publication_date": "2018-09-25",
+        "byte_size": 42149,
+        "sha256": "b53d77e1e2ebdb77ff7e0c6a3bb4dc514eabbf9ff74b3366d67b0c7589da6595"
+      },
+      "labour_market_status_2018.xlsx": {
+        "url": "https://www.nisra.gov.uk/system/files/statistics/LFSAR-1-Labour-Market-Status-2018_0.XLSX",
+        "page_url": "https://www.nisra.gov.uk/publications/annual-report-tables-2018",
+        "publication_date": "2019-06-18",
+        "byte_size": 128391,
+        "sha256": "9e467852f97cec3ee245d45b11e08053f6d23c4a9f3c3d1ee5187188acf85aff"
+      },
+      "labour_market_status_2019.xlsx": {
+        "url": "https://www.nisra.gov.uk/system/files/statistics/LFSAR-1-Labour-Market-Status-2019.XLSX",
+        "page_url": "https://www.nisra.gov.uk/publications/annual-report-tables-2019",
+        "publication_date": "2020-10-01",
+        "byte_size": 128424,
+        "sha256": "14c3ef9c276b56877e1e7a852fdf0bead825ddd946a7a0a7cfed4cc2a60ff127"
+      },
+      "labour_market_status_2020.xlsx": {
+        "url": "https://www.nisra.gov.uk/system/files/statistics/Labour-market-status-2020_1.XLSX",
+        "page_url": "https://www.nisra.gov.uk/publications/labour-force-survey-annual-tables-2020",
+        "publication_date": "2021-11-23",
+        "byte_size": 133362,
+        "sha256": "39a5cde4ce865330c1cf9344f6ef42b31931230518e5cc596f5ff6da95cdf818"
+      },
+      "labour_market_structure_2021.xlsx": {
+        "url": "https://www.nisra.gov.uk/system/files/statistics/Labour-Market-Structure-2021.XLSX",
+        "page_url": "https://www.nisra.gov.uk/publications/labour-force-survey-annual-summary-report-2021",
+        "publication_date": "2022-11-23",
+        "byte_size": 89167,
+        "sha256": "8aeeb897b2e69f49b5217ed8f5a3d2910c2a75efa282e1836541e73106aa489c"
+      },
+      "labour_market_status_2022.xlsx": {
+        "url": "https://www.nisra.gov.uk/system/files/statistics/Labour-Market-Status-2022.XLSX",
+        "page_url": "https://www.nisra.gov.uk/publications/labour-force-survey-annual-tables-2022",
+        "publication_date": "2023-10-24",
+        "byte_size": 85344,
+        "sha256": "89a16e2dc0582621dcaaa7135d6b815c862d07e5cd60148cf615bf4460e8f95c"
+      },
+      "labour_market_structure_2023.xlsx": {
+        "url": "https://www.nisra.gov.uk/system/files/statistics/labour-market-structure-2023.xlsx",
+        "page_url": "https://www.nisra.gov.uk/publications/labour-force-survey-annual-tables-2023",
+        "publication_date": "2024-07-09",
+        "byte_size": 94500,
+        "sha256": "f55befffdd2859fdfd2b6ee87b259b3695bb2e47d99feec3325d3066a99cf831"
+      },
+      "employment_by_council_2019.xlsx": {
+        "url": "https://www.nisra.gov.uk/system/files/statistics/Indicator-34-sub-population-tables-2019.XLSX",
+        "page_url": "https://www.nisra.gov.uk/publications/annual-report-tables-2019",
+        "publication_date": "2020-10-01",
+        "byte_size": 811312,
+        "sha256": "a8ca457cc8e07c7dada896c339c16f6fe4f18ef005a78d88d00397ce2d63f609"
+      },
+      "TblLFS999.xlsx": {
+        "url": "https://www.nisra.gov.uk/system/files/statistics/TblLFS999.XLSX",
+        "page_url": "https://www.nisra.gov.uk/statistics/labour-market-and-social-welfare/labour-force-survey",
+        "publication_date": "2022-11-24",
+        "byte_size": 37591,
+        "sha256": "626fc259fb196624b22aeb4018767f9727d2a434d1fa0c7e04ae0bcf61d82c3a"
+      }
+    },
+    "snapshot_sha256": "17c1d796c29e89d3509e07b3f01a84bb22102e6461aaadec825b45917cb47836"
+  },
+  "snapshot_sha256": "17c1d796c29e89d3509e07b3f01a84bb22102e6461aaadec825b45917cb47836",
+  "raw_archive_note": "Original source downloads are archived separately, identified by their recorded URLs and checksums; raw workbooks are not bundled."
+}

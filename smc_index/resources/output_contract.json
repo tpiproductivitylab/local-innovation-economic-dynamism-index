@@ -1,0 +1,578 @@
+{
+  "schema_version": 1,
+  "source_release": "3975c4b1bb6e580f8dd8dd706839f2edb3046f7b",
+  "outputs": {
+    "index_scores/la.csv": {
+      "key": [
+        "area_code",
+        "period"
+      ],
+      "columns": [
+        {
+          "name": "area_code",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "area_name",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "geography_level",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "period",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "overall_score_pca",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Business Dynamism_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Housing, Earnings and Population Mobility_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Innovation and Knowledge_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Labour Market Fluidity_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "overall_score_equal_weight",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "firm_entry_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "firm_exit_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "high_growth_firm_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "business_density_growth_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "gva_hour_growth_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "employment_rate_percentile",
+          "type": "number",
+          "nullable": true
+        },
+        {
+          "name": "part_time_employment_share_percentile",
+          "type": "number",
+          "nullable": true
+        },
+        {
+          "name": "youth_employment_rate_percentile",
+          "type": "number",
+          "nullable": true
+        },
+        {
+          "name": "l4_quals_trend_percentile",
+          "type": "number",
+          "nullable": true
+        },
+        {
+          "name": "econ_inactivity_trend_percentile",
+          "type": "number",
+          "nullable": true
+        },
+        {
+          "name": "patents_per_1000_firms_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "innovation_grants_per_1000_firms_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "housing_completions_per_1000_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "median_earnings_growth_percentile",
+          "type": "number",
+          "nullable": true
+        },
+        {
+          "name": "net_internal_migration_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "net_international_migration_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "rank",
+          "type": "number",
+          "nullable": false
+        }
+      ]
+    },
+    "index_scores/mca.csv": {
+      "key": [
+        "area_code",
+        "period"
+      ],
+      "columns": [
+        {
+          "name": "area_code",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "area_name",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "geography_level",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "period",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "overall_score_pca",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Business Dynamism_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Housing, Earnings and Population Mobility_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Innovation and Knowledge_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Labour Market Fluidity_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "overall_score_equal_weight",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "firm_entry_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "firm_exit_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "high_growth_firm_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "business_density_growth_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "gva_hour_growth_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "employment_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "part_time_employment_share_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "youth_employment_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "l4_quals_trend_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "econ_inactivity_trend_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "patents_per_1000_firms_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "innovation_grants_per_1000_firms_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "housing_completions_per_1000_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "median_earnings_growth_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "net_internal_migration_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "net_international_migration_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "rank",
+          "type": "number",
+          "nullable": false
+        }
+      ]
+    },
+    "index_scores/itl3.csv": {
+      "key": [
+        "area_code",
+        "period"
+      ],
+      "columns": [
+        {
+          "name": "area_code",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "area_name",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "geography_level",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "period",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "overall_score_pca",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Business Dynamism_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Housing, Earnings and Population Mobility_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Innovation and Knowledge_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Labour Market Fluidity_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "overall_score_equal_weight",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "firm_entry_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "firm_exit_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "high_growth_firm_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "business_density_growth_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "gva_hour_growth_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "employment_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "part_time_employment_share_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "youth_employment_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "l4_quals_trend_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "econ_inactivity_trend_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "patents_per_1000_firms_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "innovation_grants_per_1000_firms_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "housing_completions_per_1000_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "median_earnings_growth_percentile",
+          "type": "number",
+          "nullable": true
+        },
+        {
+          "name": "net_internal_migration_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "net_international_migration_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "rank",
+          "type": "number",
+          "nullable": false
+        }
+      ]
+    },
+    "index_scores/itl1.csv": {
+      "key": [
+        "area_code",
+        "period"
+      ],
+      "columns": [
+        {
+          "name": "area_code",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "area_name",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "geography_level",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "period",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "overall_score_pca",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Business Dynamism_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Housing, Earnings and Population Mobility_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Innovation and Knowledge_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "Labour Market Fluidity_score",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "overall_score_equal_weight",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "firm_entry_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "firm_exit_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "high_growth_firm_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "business_density_growth_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "gva_hour_growth_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "employment_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "part_time_employment_share_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "youth_employment_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "l4_quals_trend_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "econ_inactivity_trend_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "patents_per_1000_firms_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "innovation_grants_per_1000_firms_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "housing_completions_per_1000_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "median_earnings_growth_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "net_internal_migration_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "net_international_migration_rate_percentile",
+          "type": "number",
+          "nullable": false
+        },
+        {
+          "name": "rank",
+          "type": "number",
+          "nullable": false
+        }
+      ]
+    }
+  }
+}

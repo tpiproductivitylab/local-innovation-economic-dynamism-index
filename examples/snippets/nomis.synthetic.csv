@@ -1,0 +1,4 @@
+lad_code,lad_name,year,date_code,date_name,geography_type,geography_typecode,variable_code,variable_name,source_classification,measure_code,measure_name,obs_value,obs_status,obs_status_name,obs_conf,obs_conf_name,urn
+E07090000,Synthetic place 000,2017,2017-12,Jan 2017-Dec 2017,SYNTHETIC,0,45,Employment rate - aged 16-64,,20599,Percent,55.51027255928515,A,Synthetic numeric,0,Synthetic,SYNTHETIC
+E07090000,Synthetic place 000,2017,2017-12,Jan 2017-Dec 2017,SYNTHETIC,0,202,% in employment working part-time - aged 16-64,,20599,Percent,51.48696531300307,A,Synthetic numeric,0,Synthetic,SYNTHETIC
+E07090000,Synthetic place 000,2017,2017-12,Jan 2017-Dec 2017,SYNTHETIC,0,1207,Employment rate - aged 16-24,,20599,Percent,,B,Synthetic missing,0,Synthetic,SYNTHETIC

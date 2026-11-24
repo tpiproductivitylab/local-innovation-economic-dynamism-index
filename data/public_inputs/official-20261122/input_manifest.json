@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "data_release_id": "official-public-20261122-packaged",
+  "synthetic": false,
+  "data_kind": "observed",
+  "scope": "Nine independently prepared statistical inputs plus two unchanged project-supplied lookups",
+  "created_at_utc": "2026-11-22T09:51:59.907015+00:00",
+  "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+  "sources": {
+    "business": {
+      "counting_unit": "enterprises_and_rates",
+      "year_basis": "calendar_year",
+      "geography": "2023_LAD_internal",
+      "data_kind": "observed",
+      "source_vintage": "Business Demography 2021; Business Demography 2023; ONS Code History Database December 2023; 26 September 2025; mid-2011 to mid-2024; 2023 LAD / 2021 ITL",
+      "coverage": "complete_for_declared_domain",
+      "coverage_note": "Assessed contracted preparation domain; nullable gaps and unreconstructed historical boundaries remain in source evidence. Not a claim of complete original-source reconstruction.",
+      "column_units": {
+        "count_new_business": "enterprises",
+        "count_death_business": "enterprises",
+        "count_active_business": "enterprises",
+        "count_highgrowth_business": "enterprises",
+        "per_new_business": "percent",
+        "per_death_business": "percent",
+        "per_highgrowth_business": "per_1000_active_enterprises",
+        "business_density": "active_enterprises_per_10000_residents"
+      },
+      "preparation_evidence": "provenance/business.json; actual preparation/acquisition, not synthetic declarations",
+      "provenance_file": "provenance/business.json",
+      "table_sha256": "669ef4a885dba65b8b30e05d5422b0f34a66e0e59cf53eca3c164684a62fa1ad",
+      "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+      "provenance_sha256": "9ea7c4a5d135607b12f69ef9ed971a4376486f14c817acf86f88cd9ee11bea74"
+    },
+    "business_2017": {
+      "counting_unit": "enterprises",
+      "year_basis": "calendar_year",
+      "geography": "2023_LAD_internal",
+      "data_kind": "observed",
+      "source_vintage": "Business Demography 2017; ONS Code History Database December 2023; 2023 LAD / 2021 ITL; Business Demography 2021",
+      "coverage": "complete_for_declared_domain",
+      "coverage_note": "Assessed contracted preparation domain; nullable gaps and unreconstructed historical boundaries remain in source evidence. Not a claim of complete original-source reconstruction.",
+      "column_units": {
+        "year": "calendar_year",
+        "count_active_business": "enterprises"
+      },
+      "preparation_evidence": "provenance/business_2017.json; actual preparation/acquisition, not synthetic declarations",
+      "provenance_file": "provenance/business_2017.json",
+      "table_sha256": "e3fa507d68f1fe84a0d174da51b902bb28c20b8d569835abfa6f3ced4eb1ece4",
+      "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+      "provenance_sha256": "6701467e31b20f16f7ed122a3a9af1c478bc16a01590051dfed5fb57bc8e41fa"
+    },
+    "productivity": {
+      "counting_unit": "nominal_GVA_per_hour",
+      "year_basis": "calendar_year",
+      "geography": "2023_LAD_internal",
+      "data_kind": "observed",
+      "source_vintage": "19 June 2025; 2023 LAD / 2021 ITL",
+      "coverage": "complete_for_declared_domain",
+      "coverage_note": "Assessed contracted preparation domain; nullable gaps and unreconstructed historical boundaries remain in source evidence. Not a claim of complete original-source reconstruction.",
+      "column_units": {
+        "nominal_gvab_hour_smoothed": "nominal_GBP_per_hour"
+      },
+      "preparation_evidence": "provenance/productivity.json; actual preparation/acquisition, not synthetic declarations",
+      "provenance_file": "provenance/productivity.json",
+      "table_sha256": "6bc5ac00c99cccacec043191ce41a6e787040dd719f4e98f23b3850383231c17",
+      "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+      "provenance_sha256": "85886b8fcdb3a4d4bef978cd1f0c99addf1dc3da76d430c453f4a7cf7ff6f244"
+    },
+    "earnings": {
+      "counting_unit": "nominal_weekly_pay",
+      "year_basis": "calendar_year",
+      "geography": "2023_LAD_internal",
+      "data_kind": "observed",
+      "source_vintage": "ASHE 2015 revised; NISRA ASHE 2015 table archive; ASHE 2016 revised; NISRA ASHE 2016 table archive; ASHE 2017 revised; NISRA ASHE 2017 table archive; ASHE 2018 revised; NISRA ASHE 2018 table archive; ASHE 2019 revised; NISRA ASHE 2019 table archive; ASHE 2020 revised; NISRA ASHE 2020 table archive; ASHE 2021 revised; NISRA ASHE 2021 table archive; ASHE 2022 revised; NISRA ASHE 2022 table archive; ASHE 2023 revised; NISRA ASHE 2023 table archive; ASHE 2024 provisional; NISRA ASHE 2024 table archive; 2023 LAD / 2021 ITL",
+      "coverage": "complete_for_declared_domain",
+      "coverage_note": "Assessed contracted preparation domain; nullable gaps and unreconstructed historical boundaries remain in source evidence. Not a claim of complete original-source reconstruction.",
+      "column_units": {
+        "nominal_weekly_wage": "nominal_GBP_per_week"
+      },
+      "preparation_evidence": "provenance/earnings.json; actual preparation/acquisition, not synthetic declarations",
+      "provenance_file": "provenance/earnings.json",
+      "table_sha256": "21a9f44ebcfa4e6ab5138b17b4ed318226f78a9988b78045ff3a36cbbac7afa1",
+      "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+      "provenance_sha256": "98ec10184a9bb974e260ab118c7398b2d6d78e1e8aa90f8e78ca6729f88a35dd"
+    },
+    "population": {
+      "counting_unit": "persons",
+      "year_basis": "mid_year_with_December_date_label",
+      "geography": "2023_LAD_internal",
+      "data_kind": "observed",
+      "source_vintage": "26 September 2025; mid-2011 to mid-2024; 2023 LAD / 2021 ITL",
+      "coverage": "complete_for_declared_domain",
+      "coverage_note": "Assessed contracted preparation domain; nullable gaps and unreconstructed historical boundaries remain in source evidence. Not a claim of complete original-source reconstruction.",
+      "column_units": {
+        "all_ages_total": "persons"
+      },
+      "preparation_evidence": "provenance/population.json; actual preparation/acquisition, not synthetic declarations",
+      "provenance_file": "provenance/population.json",
+      "table_sha256": "6c58bdabdb5393dacb040f8013384347b070372c7d9076c1fe7677637ba20cd7",
+      "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+      "provenance_sha256": "f22b83f10fc18ab42f9f47f9dcc475c1c8718e0cc8f9bf7ab880d735358e3603"
+    },
+    "migration": {
+      "counting_unit": "persons",
+      "year_basis": "mid_year_components",
+      "geography": "2023_LAD_internal",
+      "data_kind": "observed",
+      "source_vintage": "26 September 2025; mid-2011 to mid-2024; 2023 LAD / 2021 ITL",
+      "coverage": "complete_for_declared_domain",
+      "coverage_note": "Assessed contracted preparation domain; nullable gaps and unreconstructed historical boundaries remain in source evidence. Not a claim of complete original-source reconstruction.",
+      "column_units": {
+        "year": "calendar_year",
+        "population": "persons",
+        "internal_net": "persons",
+        "international_net": "persons"
+      },
+      "preparation_evidence": "provenance/migration.json; actual preparation/acquisition, not synthetic declarations",
+      "provenance_file": "provenance/migration.json",
+      "table_sha256": "9483be5ab700c9b4408618de0ee658bb8a3d19c7ecca497e44a7165daa00880f",
+      "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+      "provenance_sha256": "f037737de09fa01785c1481dd039841471c0736099371e9057b2b53df01c8629"
+    },
+    "housing": {
+      "counting_unit": "completed_dwellings",
+      "year_basis": "financial_year_ending",
+      "geography": "2023_LAD_internal",
+      "data_kind": "observed",
+      "source_vintage": "Financial year ending March 2026",
+      "coverage": "complete_for_declared_domain",
+      "coverage_note": "Assessed contracted preparation domain; nullable gaps and unreconstructed historical boundaries remain in source evidence. Not a claim of complete original-source reconstruction.",
+      "column_units": {
+        "year": "calendar_year",
+        "housebuilding_completions": "completed_dwellings"
+      },
+      "preparation_evidence": "provenance/housing.json; actual preparation/acquisition, not synthetic declarations",
+      "provenance_file": "provenance/housing.json",
+      "table_sha256": "6e6dd2fa530a783c45c1cfe1416e8a31979469f74c7e60b11d2406f829286e00",
+      "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+      "provenance_sha256": "9718a0d1f9878c377dde34fa2860b959697524170f4b8a937fde56cb1b9c15ec"
+    },
+    "nomis": {
+      "counting_unit": "percent",
+      "year_basis": "calendar_year",
+      "geography": "2023_GB_LAD_internal",
+      "data_kind": "observed",
+      "source_vintage": "Nomis NM_17_5, retrieved 2026-11-22T09:45:09.733808+00:00",
+      "coverage": "complete_for_declared_domain",
+      "coverage_note": "Assessed contracted preparation domain; nullable gaps and unreconstructed historical boundaries remain in source evidence. Not a claim of complete original-source reconstruction.",
+      "column_units": {
+        "year": "calendar_year",
+        "obs_value": "percent"
+      },
+      "preparation_evidence": "provenance/nomis.json; actual preparation/acquisition, not synthetic declarations",
+      "provenance_file": "provenance/nomis.json",
+      "table_sha256": "16c193d7fca9f1830eb3e5276cfaee276e096f9b8593a7a3135b034aea8450be",
+      "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+      "provenance_sha256": "3a9801dc48edc691cf71f03afc3f6bf77a914a6e1d6cc4cf59f3366837f1e0f1"
+    },
+    "nisra": {
+      "counting_unit": "percent",
+      "year_basis": "calendar_year",
+      "geography": "NI_LGD_11",
+      "data_kind": "observed",
+      "source_vintage": "NISRA LFS, extracted 2026-11-22; named publication dates retained",
+      "coverage": "complete_for_declared_domain",
+      "coverage_note": "Assessed contracted preparation domain; nullable gaps and unreconstructed historical boundaries remain in source evidence. Not a claim of complete original-source reconstruction.",
+      "column_units": {
+        "year": "calendar_year",
+        "value": "percent"
+      },
+      "preparation_evidence": "provenance/nisra.json; actual preparation/acquisition, not synthetic declarations",
+      "provenance_file": "provenance/nisra.json",
+      "table_sha256": "17c1d796c29e89d3509e07b3f01a84bb22102e6461aaadec825b45917cb47836",
+      "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+      "provenance_sha256": "800331539116434ec65d351ec2cea0724b71a095b0be22de6400de16a17c6daa"
+    },
+    "geography": {
+      "counting_unit": "geographic_membership",
+      "year_basis": "lookup_vintage_2023",
+      "geography": "2023_LAD_internal",
+      "data_kind": "observed",
+      "source_vintage": "2023 LAD/name/ITL dictionary; exact original official download version not recorded",
+      "coverage": "complete_for_declared_domain",
+      "column_units": {},
+      "preparation_evidence": "provenance/geography.json; unchanged project-supplied file",
+      "provenance_file": "provenance/geography.json",
+      "table_sha256": "7d5c12437bcf75e901ca5b735eecbe21349f9c3c6520b9840e23a43812370453",
+      "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+      "provenance_sha256": "7ae0ed9262e6114672a6666aa66d130fcd586c1b29686b3540a00decb7c829c3"
+    },
+    "memberships": {
+      "counting_unit": "geographic_membership",
+      "year_basis": "lookup_vintage_2025",
+      "geography": "2025_membership_to_internal_LAD_bridge",
+      "data_kind": "observed",
+      "source_vintage": "2025 LAD/ITL/MCA memberships, retained exactly as supplied; exact original official download version not recorded",
+      "coverage": "complete_for_declared_domain",
+      "column_units": {},
+      "preparation_evidence": "provenance/memberships.json; unchanged file supplied by William Sarsfield, email 8 September 2026, filename itlmapping.csv",
+      "provenance_file": "provenance/memberships.json",
+      "table_sha256": "1e67b6b73dd6cd096ef14a36b63e9051e8270db60f06b5f69a017514cf8e2397",
+      "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+      "provenance_sha256": "8f7b226c643657667c54156a2f3c177af148e91aeca5fda6f441c5fc6a6bbbf1"
+    }
+  }
+}

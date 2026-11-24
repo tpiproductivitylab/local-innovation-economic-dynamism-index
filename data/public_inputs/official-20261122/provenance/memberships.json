@@ -1,0 +1,34 @@
+{
+  "source": "memberships",
+  "data_kind": "observed",
+  "sha256": "1e67b6b73dd6cd096ef14a36b63e9051e8270db60f06b5f69a017514cf8e2397",
+  "input_path": "geo_sources/itlmapping_2025.csv",
+  "provenance_status": "Supplied by William Sarsfield on 8 September 2026. The exact original official download version is not recorded in this repository.",
+  "vintage_description": "2025 LAD/ITL/MCA memberships, retained exactly as supplied",
+  "content_treatment": "Copied unchanged; no code, name, population or membership edits.",
+  "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
+  "supplied_by": "William Sarsfield",
+  "email_date": "2026-09-08",
+  "supplied_filename": "itlmapping.csv",
+  "supply_purpose": "Updated geographical mapping, including the Sheffield and Barnsley LA codes.",
+  "supplied_file_verification": {
+    "checked_on": "2026-11-23",
+    "sha256": "1e67b6b73dd6cd096ef14a36b63e9051e8270db60f06b5f69a017514cf8e2397",
+    "byte_identical_to_packaged_table": true,
+    "rows": 362,
+    "unique_local_authorities": 361,
+    "unique_itl3_regions": 182
+  },
+  "probable_ons_sources": [
+    {
+      "description": "Probable ONS ITL source: April 2025 LAD to January 2025 ITL lookup",
+      "url": "https://www.data.gov.uk/dataset/290ca0ac-dc62-4b9a-a5f3-6065e46d7138/local-authority-district-april-2025-to-lau1-to-itl3-to-itl2-to-itl1-january-2025-lookup-in-the-"
+    },
+    {
+      "description": "Probable ONS combined-authority source: May 2025 LAD to Combined Authority lookup",
+      "url": "https://www.data.gov.uk/dataset/b41b9490-ff42-42e6-a12d-60bc4672c10f/local-authority-district-to-combined-authority-may-2025-lookup-in-en"
+    }
+  ],
+  "source_identification_status": "Current best-supported identifications, subject to William Sarsfield's confirmation; not a confirmed preparation history or exact original download edition.",
+  "ons_attribution": "Source: Office for National Statistics. Contains public sector information licensed under the Open Government Licence v3.0, subject to individual dataset terms and exceptions; catalogue entries do not specify a dataset licence."
+}

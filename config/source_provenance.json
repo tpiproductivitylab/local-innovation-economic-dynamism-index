@@ -1,0 +1,71 @@
+{
+  "source_commit": "d15f512d741b76e23d638de9e1e295f9a3bb71ba",
+  "accepted_data_release_commit": "3975c4b1bb6e580f8dd8dd706839f2edb3046f7b",
+  "accepted_fit_id": "smc-2023-v1",
+  "public_input_bundle": "data/public_inputs/official-20261122",
+  "public_data_release_id": "official-public-20261122-packaged",
+  "source_files": [
+    {
+      "source": "index/index_math.py",
+      "package_path": "smc_index/index_math.py",
+      "source_sha256_utf8_lf": "8c53ee6d702bb176eafcc8de9b8427d1ddf5ed4aa1a07961b56004175bf35638"
+    },
+    {
+      "source": "index/qa_math.py",
+      "package_path": "smc_index/qa_math.py",
+      "source_sha256_utf8_lf": "9b471ce6a03bd7cd6f40374349da0d6f19c66df5117bca62eb8d09d75eea0c95"
+    },
+    {
+      "source": "index/nomis_aps.py",
+      "package_path": "smc_index/nomis_aps.py",
+      "source_sha256_utf8_lf": "ee06b1281679de6c1502a114e3e41582c4f12e3ea2b49537542be6b570dd8025"
+    },
+    {
+      "source": "index/nisra_lfs.py",
+      "package_path": "smc_index/nisra_lfs.py",
+      "source_sha256_utf8_lf": "a4ebc98ef0066a867dfecf8f8bb4e049527049eaf4e08870862497d3f6c814c7"
+    },
+    {
+      "source": "index/indicator_readers.py",
+      "package_path": "smc_index/indicator_readers.py",
+      "source_sha256_utf8_lf": "76eeeaf5288086d791ff3225ba67c8076ffb3e698b74f0bdbb3fd91d81242cd6"
+    },
+    {
+      "source": "index/production_qa.py",
+      "package_path": "smc_index/production_qa.py",
+      "source_sha256_utf8_lf": "9f47e885d76ab43fa3f86f1e998c124e5cc116f58c6c7d48e3cf38c6f63caf92"
+    },
+    {
+      "source": "index/03_qa_validation.py",
+      "package_path": "smc_index/qa.py",
+      "source_sha256_utf8_lf": "974da7b37a52d2ade6b22390802d3c0672343c5e1995bac80baeac308eca9e42"
+    },
+    {
+      "source": "index/00_extract_nisra_lfs.py",
+      "package_path": "smc_index/nisra_extract.py",
+      "source_sha256_utf8_lf": "e934ce19e45fe333b459b58ff7fb5f1ff61decefa67da8fb7228fb67aa73fee9"
+    },
+    {
+      "source": "index/reference_fit.py",
+      "package_path": "smc_index/reference_fit.py",
+      "source_sha256_utf8_lf": "3772185c469762b19d08cd4d0f907be10c21c6aaf2f7e3e7be3f8a3a1856b421"
+    },
+    {
+      "source": "index/config/indicator_config.csv",
+      "package_path": "smc_index/resources/indicator_config.csv",
+      "source_sha256_utf8_lf": "73aaa84cf4c6f9a202e80b33e701c209ce842e18b64277668ce95f3ec817c936"
+    },
+    {
+      "source": "index/02_construct_index.py",
+      "package_path": "smc_index/pipeline.py"
+    },
+    {
+      "source": "index/tests/test_index_math.py and test_qa_math.py",
+      "package_path": "tests/"
+    }
+  ],
+  "hash_convention": "Source hashes identify upstream UTF-8 content with CRLF normalised to LF. Current package byte hashes are recorded in release_allowlist.json.",
+  "accepted_release_manifest": "smc_index/resources/releases/accepted-2020-2023.json",
+  "data_provenance_manifest": "data/public_inputs/official-20261122/input_manifest.json",
+  "permissions": "The proposed MIT software licence, expected copyright ownership of The Productivity Institute and public redistribution of the eleven-table bundle remain subject to final confirmation. Source-data terms and attribution are documented separately in docs/data_licensing.md."
+}

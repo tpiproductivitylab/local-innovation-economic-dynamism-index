@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "data_release_id": "synthetic-demo-v1",
+  "synthetic": true,
+  "sources": {
+    "business": {
+      "counting_unit": "enterprises_and_rates",
+      "year_basis": "calendar_year",
+      "geography": "2023_LAD_internal",
+      "column_units": {
+        "count_new_business": "enterprises",
+        "count_death_business": "enterprises",
+        "count_active_business": "enterprises",
+        "count_highgrowth_business": "enterprises",
+        "per_new_business": "percent",
+        "per_death_business": "percent",
+        "per_highgrowth_business": "per_1000_active_enterprises",
+        "business_density": "active_enterprises_per_10000_residents"
+      },
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    },
+    "productivity": {
+      "counting_unit": "nominal_GVA_per_hour",
+      "year_basis": "calendar_year",
+      "geography": "2023_LAD_internal",
+      "column_units": {
+        "nominal_gvab_hour_smoothed": "nominal_GBP_per_hour"
+      },
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    },
+    "earnings": {
+      "counting_unit": "nominal_weekly_pay",
+      "year_basis": "calendar_year",
+      "geography": "2023_LAD_internal",
+      "column_units": {
+        "nominal_weekly_wage": "nominal_GBP_per_week"
+      },
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    },
+    "population": {
+      "counting_unit": "persons",
+      "year_basis": "mid_year_with_December_date_label",
+      "geography": "2023_LAD_internal",
+      "column_units": {
+        "all_ages_total": "persons"
+      },
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    },
+    "geography": {
+      "counting_unit": "geographic_membership",
+      "year_basis": "lookup_vintage_2023",
+      "geography": "2023_LAD_internal",
+      "column_units": {},
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    },
+    "business_2017": {
+      "counting_unit": "enterprises",
+      "year_basis": "calendar_year",
+      "geography": "2023_LAD_internal",
+      "column_units": {
+        "year": "calendar_year",
+        "count_active_business": "enterprises"
+      },
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    },
+    "housing": {
+      "counting_unit": "completed_dwellings",
+      "year_basis": "financial_year_ending",
+      "geography": "2023_LAD_internal",
+      "column_units": {
+        "year": "calendar_year",
+        "housebuilding_completions": "completed_dwellings"
+      },
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    },
+    "migration": {
+      "counting_unit": "persons",
+      "year_basis": "mid_year_components",
+      "geography": "2023_LAD_internal",
+      "column_units": {
+        "year": "calendar_year",
+        "population": "persons",
+        "internal_net": "persons",
+        "international_net": "persons"
+      },
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    },
+    "nomis": {
+      "counting_unit": "percent",
+      "year_basis": "calendar_year",
+      "geography": "2023_GB_LAD_internal",
+      "column_units": {
+        "year": "calendar_year",
+        "obs_value": "percent"
+      },
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    },
+    "nisra": {
+      "counting_unit": "percent",
+      "year_basis": "calendar_year",
+      "geography": "NI_LGD_11",
+      "column_units": {
+        "year": "calendar_year",
+        "value": "percent"
+      },
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    },
+    "patents": {
+      "counting_unit": "fractional_patent_publications",
+      "year_basis": "priority_year",
+      "geography": "2023_LAD_internal",
+      "column_units": {
+        "year": "calendar_year",
+        "fractional_patents": "fractional_patent_publications"
+      },
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    },
+    "grants": {
+      "counting_unit": "fractional_project_participant_counts",
+      "year_basis": "project_start_calendar_year",
+      "geography": "2023_LAD_internal",
+      "column_units": {
+        "year": "calendar_year",
+        "fractional_grants": "fractional_project_participant_counts"
+      },
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    },
+    "memberships": {
+      "counting_unit": "geographic_membership",
+      "year_basis": "lookup_vintage_2025",
+      "geography": "2025_membership_to_internal_LAD_bridge",
+      "column_units": {},
+      "coverage": "complete_for_declared_domain",
+      "source_vintage": "SYNTHETIC-v1",
+      "preparation_evidence": "Fabricated with fixed random seed 734; no observed source values used"
+    }
+  }
+}

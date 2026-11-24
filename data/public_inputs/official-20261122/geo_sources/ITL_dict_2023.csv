@@ -1,0 +1,1092 @@
+lad_code,lad_name,itl_code,itl_level,itl_name
+E06000001,Hartlepool,TLC,itl1,North East (England)
+E06000001,Hartlepool,TLC1,itl2,Tees Valley and Durham
+E06000001,Hartlepool,TLC11,itl3,Hartlepool and Stockton-on-Tees
+E06000002,Middlesbrough,TLC,itl1,North East (England)
+E06000002,Middlesbrough,TLC1,itl2,Tees Valley and Durham
+E06000002,Middlesbrough,TLC12,itl3,South Teesside
+E06000003,Redcar and Cleveland,TLC,itl1,North East (England)
+E06000003,Redcar and Cleveland,TLC1,itl2,Tees Valley and Durham
+E06000003,Redcar and Cleveland,TLC12,itl3,South Teesside
+E06000004,Stockton-on-Tees,TLC,itl1,North East (England)
+E06000004,Stockton-on-Tees,TLC1,itl2,Tees Valley and Durham
+E06000004,Stockton-on-Tees,TLC11,itl3,Hartlepool and Stockton-on-Tees
+E06000005,Darlington,TLC,itl1,North East (England)
+E06000005,Darlington,TLC1,itl2,Tees Valley and Durham
+E06000005,Darlington,TLC13,itl3,Darlington
+E06000006,Halton,TLD,itl1,North West (England)
+E06000006,Halton,TLD7,itl2,Merseyside
+E06000006,Halton,TLD71,itl3,East Merseyside
+E06000007,Warrington,TLD,itl1,North West (England)
+E06000007,Warrington,TLD6,itl2,Cheshire
+E06000007,Warrington,TLD61,itl3,Warrington
+E06000008,Blackburn with Darwen,TLD,itl1,North West (England)
+E06000008,Blackburn with Darwen,TLD4,itl2,Lancashire
+E06000008,Blackburn with Darwen,TLD41,itl3,Blackburn with Darwen
+E06000009,Blackpool,TLD,itl1,North West (England)
+E06000009,Blackpool,TLD4,itl2,Lancashire
+E06000009,Blackpool,TLD42,itl3,Blackpool
+E06000010,"Kingston upon Hull, City of",TLE,itl1,Yorkshire and The Humber
+E06000010,"Kingston upon Hull, City of",TLE1,itl2,East Yorkshire and Northern Lincolnshire
+E06000010,"Kingston upon Hull, City of",TLE11,itl3,"Kingston upon Hull, City of"
+E06000011,East Riding of Yorkshire,TLE,itl1,Yorkshire and The Humber
+E06000011,East Riding of Yorkshire,TLE1,itl2,East Yorkshire and Northern Lincolnshire
+E06000011,East Riding of Yorkshire,TLE12,itl3,East Riding of Yorkshire
+E06000012,North East Lincolnshire,TLE,itl1,Yorkshire and The Humber
+E06000012,North East Lincolnshire,TLE1,itl2,East Yorkshire and Northern Lincolnshire
+E06000012,North East Lincolnshire,TLE13,itl3,North and North East Lincolnshire
+E06000013,North Lincolnshire,TLE,itl1,Yorkshire and The Humber
+E06000013,North Lincolnshire,TLE1,itl2,East Yorkshire and Northern Lincolnshire
+E06000013,North Lincolnshire,TLE13,itl3,North and North East Lincolnshire
+E06000014,York,TLE,itl1,Yorkshire and The Humber
+E06000014,York,TLE2,itl2,North Yorkshire
+E06000014,York,TLE21,itl3,York
+E06000015,Derby,TLF,itl1,East Midlands (England)
+E06000015,Derby,TLF1,itl2,Derbyshire and Nottinghamshire
+E06000015,Derby,TLF11,itl3,Derby
+E06000016,Leicester,TLF,itl1,East Midlands (England)
+E06000016,Leicester,TLF2,itl2,"Leicestershire, Rutland and Northamptonshire"
+E06000016,Leicester,TLF21,itl3,Leicester
+E06000017,Rutland,TLF,itl1,East Midlands (England)
+E06000017,Rutland,TLF2,itl2,"Leicestershire, Rutland and Northamptonshire"
+E06000017,Rutland,TLF22,itl3,Leicestershire CC and Rutland
+E06000018,Nottingham,TLF,itl1,East Midlands (England)
+E06000018,Nottingham,TLF1,itl2,Derbyshire and Nottinghamshire
+E06000018,Nottingham,TLF14,itl3,Nottingham
+E06000019,"Herefordshire, County of",TLG,itl1,West Midlands (England)
+E06000019,"Herefordshire, County of",TLG1,itl2,"Herefordshire, Worcestershire and Warwickshire"
+E06000019,"Herefordshire, County of",TLG11,itl3,"Herefordshire, County of"
+E06000020,Telford and Wrekin,TLG,itl1,West Midlands (England)
+E06000020,Telford and Wrekin,TLG2,itl2,Shropshire and Staffordshire
+E06000020,Telford and Wrekin,TLG21,itl3,Telford and Wrekin
+E06000021,Stoke-on-Trent,TLG,itl1,West Midlands (England)
+E06000021,Stoke-on-Trent,TLG2,itl2,Shropshire and Staffordshire
+E06000021,Stoke-on-Trent,TLG23,itl3,Stoke-on-Trent
+E06000022,Bath and North East Somerset,TLK,itl1,South West (England)
+E06000022,Bath and North East Somerset,TLK1,itl2,"Gloucestershire, Wiltshire and Bath/Bristol area"
+E06000022,Bath and North East Somerset,TLK12,itl3,"Bath and North East Somerset, North Somerset and South Gloucestershire"
+E06000023,"Bristol, City of",TLK,itl1,South West (England)
+E06000023,"Bristol, City of",TLK1,itl2,"Gloucestershire, Wiltshire and Bath/Bristol area"
+E06000023,"Bristol, City of",TLK11,itl3,"Bristol, City of"
+E06000024,North Somerset,TLK,itl1,South West (England)
+E06000024,North Somerset,TLK1,itl2,"Gloucestershire, Wiltshire and Bath/Bristol area"
+E06000024,North Somerset,TLK12,itl3,"Bath and North East Somerset, North Somerset and South Gloucestershire"
+E06000025,South Gloucestershire,TLK,itl1,South West (England)
+E06000025,South Gloucestershire,TLK1,itl2,"Gloucestershire, Wiltshire and Bath/Bristol area"
+E06000025,South Gloucestershire,TLK12,itl3,"Bath and North East Somerset, North Somerset and South Gloucestershire"
+E06000026,Plymouth,TLK,itl1,South West (England)
+E06000026,Plymouth,TLK4,itl2,Devon
+E06000026,Plymouth,TLK41,itl3,Plymouth
+E06000027,Torbay,TLK,itl1,South West (England)
+E06000027,Torbay,TLK4,itl2,Devon
+E06000027,Torbay,TLK42,itl3,Torbay
+E06000030,Swindon,TLK,itl1,South West (England)
+E06000030,Swindon,TLK1,itl2,"Gloucestershire, Wiltshire and Bath/Bristol area"
+E06000030,Swindon,TLK14,itl3,Swindon
+E06000031,Peterborough,TLH,itl1,East
+E06000031,Peterborough,TLH1,itl2,East Anglia
+E06000031,Peterborough,TLH11,itl3,Peterborough
+E06000032,Luton,TLH,itl1,East
+E06000032,Luton,TLH2,itl2,Bedfordshire and Hertfordshire
+E06000032,Luton,TLH21,itl3,Luton
+E06000033,Southend-on-Sea,TLH,itl1,East
+E06000033,Southend-on-Sea,TLH3,itl2,Essex
+E06000033,Southend-on-Sea,TLH31,itl3,Southend-on-Sea
+E06000034,Thurrock,TLH,itl1,East
+E06000034,Thurrock,TLH3,itl2,Essex
+E06000034,Thurrock,TLH32,itl3,Thurrock
+E06000035,Medway,TLJ,itl1,South East (England)
+E06000035,Medway,TLJ4,itl2,Kent
+E06000035,Medway,TLJ41,itl3,Medway
+E06000036,Bracknell Forest,TLJ,itl1,South East (England)
+E06000036,Bracknell Forest,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E06000036,Bracknell Forest,TLJ11,itl3,Berkshire
+E06000037,West Berkshire,TLJ,itl1,South East (England)
+E06000037,West Berkshire,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E06000037,West Berkshire,TLJ11,itl3,Berkshire
+E06000038,Reading,TLJ,itl1,South East (England)
+E06000038,Reading,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E06000038,Reading,TLJ11,itl3,Berkshire
+E06000039,Slough,TLJ,itl1,South East (England)
+E06000039,Slough,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E06000039,Slough,TLJ11,itl3,Berkshire
+E06000040,Windsor and Maidenhead,TLJ,itl1,South East (England)
+E06000040,Windsor and Maidenhead,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E06000040,Windsor and Maidenhead,TLJ11,itl3,Berkshire
+E06000041,Wokingham,TLJ,itl1,South East (England)
+E06000041,Wokingham,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E06000041,Wokingham,TLJ11,itl3,Berkshire
+E06000042,Milton Keynes,TLJ,itl1,South East (England)
+E06000042,Milton Keynes,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E06000042,Milton Keynes,TLJ12,itl3,Milton Keynes
+E06000043,Brighton and Hove,TLJ,itl1,South East (England)
+E06000043,Brighton and Hove,TLJ2,itl2,"Surrey, East and West Sussex"
+E06000043,Brighton and Hove,TLJ21,itl3,Brighton and Hove
+E06000044,Portsmouth,TLJ,itl1,South East (England)
+E06000044,Portsmouth,TLJ3,itl2,Hampshire and Isle of Wight
+E06000044,Portsmouth,TLJ31,itl3,Portsmouth
+E06000045,Southampton,TLJ,itl1,South East (England)
+E06000045,Southampton,TLJ3,itl2,Hampshire and Isle of Wight
+E06000045,Southampton,TLJ32,itl3,Southampton
+E06000046,Isle of Wight,TLJ,itl1,South East (England)
+E06000046,Isle of Wight,TLJ3,itl2,Hampshire and Isle of Wight
+E06000046,Isle of Wight,TLJ34,itl3,Isle of Wight
+E06000047,County Durham,TLC,itl1,North East (England)
+E06000047,County Durham,TLC1,itl2,Tees Valley and Durham
+E06000047,County Durham,TLC14,itl3,Durham
+E06000049,Cheshire East,TLD,itl1,North West (England)
+E06000049,Cheshire East,TLD6,itl2,Cheshire
+E06000049,Cheshire East,TLD62,itl3,Cheshire East
+E06000050,Cheshire West and Chester,TLD,itl1,North West (England)
+E06000050,Cheshire West and Chester,TLD6,itl2,Cheshire
+E06000050,Cheshire West and Chester,TLD63,itl3,Cheshire West and Chester
+E06000051,Shropshire,TLG,itl1,West Midlands (England)
+E06000051,Shropshire,TLG2,itl2,Shropshire and Staffordshire
+E06000051,Shropshire,TLG22,itl3,Shropshire
+E06000052,Cornwall,TLK,itl1,South West (England)
+E06000052,Cornwall,TLK3,itl2,Cornwall and Isles of Scilly
+E06000052,Cornwall,TLK30,itl3,Cornwall and Isles of Scilly
+E06000053,Isles of Scilly,TLK,itl1,South West (England)
+E06000053,Isles of Scilly,TLK3,itl2,Cornwall and Isles of Scilly
+E06000053,Isles of Scilly,TLK30,itl3,Cornwall and Isles of Scilly
+E06000054,Wiltshire,TLK,itl1,South West (England)
+E06000054,Wiltshire,TLK1,itl2,"Gloucestershire, Wiltshire and Bath/Bristol area"
+E06000054,Wiltshire,TLK15,itl3,Wiltshire
+E06000055,Bedford,TLH,itl1,East
+E06000055,Bedford,TLH2,itl2,Bedfordshire and Hertfordshire
+E06000055,Bedford,TLH24,itl3,Bedford
+E06000056,Central Bedfordshire,TLH,itl1,East
+E06000056,Central Bedfordshire,TLH2,itl2,Bedfordshire and Hertfordshire
+E06000056,Central Bedfordshire,TLH25,itl3,Central Bedfordshire
+E06000057,Northumberland,TLC,itl1,North East (England)
+E06000057,Northumberland,TLC2,itl2,"Northumberland, and Tyne and Wear"
+E06000057,Northumberland,TLC21,itl3,Northumberland
+E06000058,"Bournemouth, Christchurch and Poole",TLK,itl1,South West (England)
+E06000058,"Bournemouth, Christchurch and Poole",TLK2,itl2,Dorset and Somerset
+E06000058,"Bournemouth, Christchurch and Poole",TLK24,itl3,"Bournemouth, Christchurch and Poole"
+E06000059,Dorset,TLK,itl1,South West (England)
+E06000059,Dorset,TLK2,itl2,Dorset and Somerset
+E06000059,Dorset,TLK25,itl3,Dorset
+E06000060,Buckinghamshire,TLJ,itl1,South East (England)
+E06000060,Buckinghamshire,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E06000060,Buckinghamshire,TLJ13,itl3,Buckinghamshire
+E06000061,North Northamptonshire,TLF,itl1,East Midlands (England)
+E06000061,North Northamptonshire,TLF2,itl2,"Leicestershire, Rutland and Northamptonshire"
+E06000061,North Northamptonshire,TLF25,itl3,North Northamptonshire
+E06000062,West Northamptonshire,TLF,itl1,East Midlands (England)
+E06000062,West Northamptonshire,TLF2,itl2,"Leicestershire, Rutland and Northamptonshire"
+E06000062,West Northamptonshire,TLF24,itl3,West Northamptonshire
+E06000063,Cumberland,TLD,itl1,North West (England)
+E06000063,Cumberland,TLD1,itl2,Cumbria
+E06000063,Cumberland,TLD11,itl3,West Cumbria
+E06000063,Cumberland,TLD12,itl3,East Cumbria
+E06000064,Westmorland and Furness,TLD,itl1,North West (England)
+E06000064,Westmorland and Furness,TLD1,itl2,Cumbria
+E06000064,Westmorland and Furness,TLD11,itl3,West Cumbria
+E06000064,Westmorland and Furness,TLD12,itl3,East Cumbria
+E06000065,North Yorkshire,TLE,itl1,Yorkshire and The Humber
+E06000065,North Yorkshire,TLE2,itl2,North Yorkshire
+E06000065,North Yorkshire,TLE22,itl3,North Yorkshire CC
+E06000066,Somerset,TLK,itl1,South West (England)
+E06000066,Somerset,TLK2,itl2,Dorset and Somerset
+E06000066,Somerset,TLK23,itl3,Somerset CC
+E07000008,Cambridge,TLH,itl1,East
+E07000008,Cambridge,TLH1,itl2,East Anglia
+E07000008,Cambridge,TLH12,itl3,Cambridgeshire CC
+E07000009,East Cambridgeshire,TLH,itl1,East
+E07000009,East Cambridgeshire,TLH1,itl2,East Anglia
+E07000009,East Cambridgeshire,TLH12,itl3,Cambridgeshire CC
+E07000010,Fenland,TLH,itl1,East
+E07000010,Fenland,TLH1,itl2,East Anglia
+E07000010,Fenland,TLH12,itl3,Cambridgeshire CC
+E07000011,Huntingdonshire,TLH,itl1,East
+E07000011,Huntingdonshire,TLH1,itl2,East Anglia
+E07000011,Huntingdonshire,TLH12,itl3,Cambridgeshire CC
+E07000012,South Cambridgeshire,TLH,itl1,East
+E07000012,South Cambridgeshire,TLH1,itl2,East Anglia
+E07000012,South Cambridgeshire,TLH12,itl3,Cambridgeshire CC
+E07000032,Amber Valley,TLF,itl1,East Midlands (England)
+E07000032,Amber Valley,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000032,Amber Valley,TLF13,itl3,South and West Derbyshire
+E07000033,Bolsover,TLF,itl1,East Midlands (England)
+E07000033,Bolsover,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000033,Bolsover,TLF12,itl3,East Derbyshire
+E07000034,Chesterfield,TLF,itl1,East Midlands (England)
+E07000034,Chesterfield,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000034,Chesterfield,TLF12,itl3,East Derbyshire
+E07000035,Derbyshire Dales,TLF,itl1,East Midlands (England)
+E07000035,Derbyshire Dales,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000035,Derbyshire Dales,TLF13,itl3,South and West Derbyshire
+E07000036,Erewash,TLF,itl1,East Midlands (England)
+E07000036,Erewash,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000036,Erewash,TLF13,itl3,South and West Derbyshire
+E07000037,High Peak,TLF,itl1,East Midlands (England)
+E07000037,High Peak,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000037,High Peak,TLF13,itl3,South and West Derbyshire
+E07000038,North East Derbyshire,TLF,itl1,East Midlands (England)
+E07000038,North East Derbyshire,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000038,North East Derbyshire,TLF12,itl3,East Derbyshire
+E07000039,South Derbyshire,TLF,itl1,East Midlands (England)
+E07000039,South Derbyshire,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000039,South Derbyshire,TLF13,itl3,South and West Derbyshire
+E07000040,East Devon,TLK,itl1,South West (England)
+E07000040,East Devon,TLK4,itl2,Devon
+E07000040,East Devon,TLK43,itl3,Devon CC
+E07000041,Exeter,TLK,itl1,South West (England)
+E07000041,Exeter,TLK4,itl2,Devon
+E07000041,Exeter,TLK43,itl3,Devon CC
+E07000042,Mid Devon,TLK,itl1,South West (England)
+E07000042,Mid Devon,TLK4,itl2,Devon
+E07000042,Mid Devon,TLK43,itl3,Devon CC
+E07000043,North Devon,TLK,itl1,South West (England)
+E07000043,North Devon,TLK4,itl2,Devon
+E07000043,North Devon,TLK43,itl3,Devon CC
+E07000044,South Hams,TLK,itl1,South West (England)
+E07000044,South Hams,TLK4,itl2,Devon
+E07000044,South Hams,TLK43,itl3,Devon CC
+E07000045,Teignbridge,TLK,itl1,South West (England)
+E07000045,Teignbridge,TLK4,itl2,Devon
+E07000045,Teignbridge,TLK43,itl3,Devon CC
+E07000046,Torridge,TLK,itl1,South West (England)
+E07000046,Torridge,TLK4,itl2,Devon
+E07000046,Torridge,TLK43,itl3,Devon CC
+E07000047,West Devon,TLK,itl1,South West (England)
+E07000047,West Devon,TLK4,itl2,Devon
+E07000047,West Devon,TLK43,itl3,Devon CC
+E07000061,Eastbourne,TLJ,itl1,South East (England)
+E07000061,Eastbourne,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000061,Eastbourne,TLJ22,itl3,East Sussex CC
+E07000062,Hastings,TLJ,itl1,South East (England)
+E07000062,Hastings,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000062,Hastings,TLJ22,itl3,East Sussex CC
+E07000063,Lewes,TLJ,itl1,South East (England)
+E07000063,Lewes,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000063,Lewes,TLJ22,itl3,East Sussex CC
+E07000064,Rother,TLJ,itl1,South East (England)
+E07000064,Rother,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000064,Rother,TLJ22,itl3,East Sussex CC
+E07000065,Wealden,TLJ,itl1,South East (England)
+E07000065,Wealden,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000065,Wealden,TLJ22,itl3,East Sussex CC
+E07000066,Basildon,TLH,itl1,East
+E07000066,Basildon,TLH3,itl2,Essex
+E07000066,Basildon,TLH37,itl3,Essex Thames Gateway
+E07000067,Braintree,TLH,itl1,East
+E07000067,Braintree,TLH3,itl2,Essex
+E07000067,Braintree,TLH34,itl3,Essex Haven Gateway
+E07000068,Brentwood,TLH,itl1,East
+E07000068,Brentwood,TLH3,itl2,Essex
+E07000068,Brentwood,TLH36,itl3,Heart of Essex
+E07000069,Castle Point,TLH,itl1,East
+E07000069,Castle Point,TLH3,itl2,Essex
+E07000069,Castle Point,TLH37,itl3,Essex Thames Gateway
+E07000070,Chelmsford,TLH,itl1,East
+E07000070,Chelmsford,TLH3,itl2,Essex
+E07000070,Chelmsford,TLH36,itl3,Heart of Essex
+E07000071,Colchester,TLH,itl1,East
+E07000071,Colchester,TLH3,itl2,Essex
+E07000071,Colchester,TLH34,itl3,Essex Haven Gateway
+E07000072,Epping Forest,TLH,itl1,East
+E07000072,Epping Forest,TLH3,itl2,Essex
+E07000072,Epping Forest,TLH35,itl3,West Essex
+E07000073,Harlow,TLH,itl1,East
+E07000073,Harlow,TLH3,itl2,Essex
+E07000073,Harlow,TLH35,itl3,West Essex
+E07000074,Maldon,TLH,itl1,East
+E07000074,Maldon,TLH3,itl2,Essex
+E07000074,Maldon,TLH36,itl3,Heart of Essex
+E07000075,Rochford,TLH,itl1,East
+E07000075,Rochford,TLH3,itl2,Essex
+E07000075,Rochford,TLH37,itl3,Essex Thames Gateway
+E07000076,Tendring,TLH,itl1,East
+E07000076,Tendring,TLH3,itl2,Essex
+E07000076,Tendring,TLH34,itl3,Essex Haven Gateway
+E07000077,Uttlesford,TLH,itl1,East
+E07000077,Uttlesford,TLH3,itl2,Essex
+E07000077,Uttlesford,TLH35,itl3,West Essex
+E07000078,Cheltenham,TLK,itl1,South West (England)
+E07000078,Cheltenham,TLK1,itl2,"Gloucestershire, Wiltshire and Bath/Bristol area"
+E07000078,Cheltenham,TLK13,itl3,Gloucestershire CC
+E07000079,Cotswold,TLK,itl1,South West (England)
+E07000079,Cotswold,TLK1,itl2,"Gloucestershire, Wiltshire and Bath/Bristol area"
+E07000079,Cotswold,TLK13,itl3,Gloucestershire CC
+E07000080,Forest of Dean,TLK,itl1,South West (England)
+E07000080,Forest of Dean,TLK1,itl2,"Gloucestershire, Wiltshire and Bath/Bristol area"
+E07000080,Forest of Dean,TLK13,itl3,Gloucestershire CC
+E07000081,Gloucester,TLK,itl1,South West (England)
+E07000081,Gloucester,TLK1,itl2,"Gloucestershire, Wiltshire and Bath/Bristol area"
+E07000081,Gloucester,TLK13,itl3,Gloucestershire CC
+E07000082,Stroud,TLK,itl1,South West (England)
+E07000082,Stroud,TLK1,itl2,"Gloucestershire, Wiltshire and Bath/Bristol area"
+E07000082,Stroud,TLK13,itl3,Gloucestershire CC
+E07000083,Tewkesbury,TLK,itl1,South West (England)
+E07000083,Tewkesbury,TLK1,itl2,"Gloucestershire, Wiltshire and Bath/Bristol area"
+E07000083,Tewkesbury,TLK13,itl3,Gloucestershire CC
+E07000084,Basingstoke and Deane,TLJ,itl1,South East (England)
+E07000084,Basingstoke and Deane,TLJ3,itl2,Hampshire and Isle of Wight
+E07000084,Basingstoke and Deane,TLJ37,itl3,North Hampshire
+E07000085,East Hampshire,TLJ,itl1,South East (England)
+E07000085,East Hampshire,TLJ3,itl2,Hampshire and Isle of Wight
+E07000085,East Hampshire,TLJ36,itl3,Central Hampshire
+E07000086,Eastleigh,TLJ,itl1,South East (England)
+E07000086,Eastleigh,TLJ3,itl2,Hampshire and Isle of Wight
+E07000086,Eastleigh,TLJ35,itl3,South Hampshire
+E07000087,Fareham,TLJ,itl1,South East (England)
+E07000087,Fareham,TLJ3,itl2,Hampshire and Isle of Wight
+E07000087,Fareham,TLJ35,itl3,South Hampshire
+E07000088,Gosport,TLJ,itl1,South East (England)
+E07000088,Gosport,TLJ3,itl2,Hampshire and Isle of Wight
+E07000088,Gosport,TLJ35,itl3,South Hampshire
+E07000089,Hart,TLJ,itl1,South East (England)
+E07000089,Hart,TLJ3,itl2,Hampshire and Isle of Wight
+E07000089,Hart,TLJ37,itl3,North Hampshire
+E07000090,Havant,TLJ,itl1,South East (England)
+E07000090,Havant,TLJ3,itl2,Hampshire and Isle of Wight
+E07000090,Havant,TLJ35,itl3,South Hampshire
+E07000091,New Forest,TLJ,itl1,South East (England)
+E07000091,New Forest,TLJ3,itl2,Hampshire and Isle of Wight
+E07000091,New Forest,TLJ36,itl3,Central Hampshire
+E07000092,Rushmoor,TLJ,itl1,South East (England)
+E07000092,Rushmoor,TLJ3,itl2,Hampshire and Isle of Wight
+E07000092,Rushmoor,TLJ37,itl3,North Hampshire
+E07000093,Test Valley,TLJ,itl1,South East (England)
+E07000093,Test Valley,TLJ3,itl2,Hampshire and Isle of Wight
+E07000093,Test Valley,TLJ36,itl3,Central Hampshire
+E07000094,Winchester,TLJ,itl1,South East (England)
+E07000094,Winchester,TLJ3,itl2,Hampshire and Isle of Wight
+E07000094,Winchester,TLJ36,itl3,Central Hampshire
+E07000095,Broxbourne,TLH,itl1,East
+E07000095,Broxbourne,TLH2,itl2,Bedfordshire and Hertfordshire
+E07000095,Broxbourne,TLH23,itl3,Hertfordshire CC
+E07000096,Dacorum,TLH,itl1,East
+E07000096,Dacorum,TLH2,itl2,Bedfordshire and Hertfordshire
+E07000096,Dacorum,TLH23,itl3,Hertfordshire CC
+E07000098,Hertsmere,TLH,itl1,East
+E07000098,Hertsmere,TLH2,itl2,Bedfordshire and Hertfordshire
+E07000098,Hertsmere,TLH23,itl3,Hertfordshire CC
+E07000099,North Hertfordshire,TLH,itl1,East
+E07000099,North Hertfordshire,TLH2,itl2,Bedfordshire and Hertfordshire
+E07000099,North Hertfordshire,TLH23,itl3,Hertfordshire CC
+E07000102,Three Rivers,TLH,itl1,East
+E07000102,Three Rivers,TLH2,itl2,Bedfordshire and Hertfordshire
+E07000102,Three Rivers,TLH23,itl3,Hertfordshire CC
+E07000103,Watford,TLH,itl1,East
+E07000103,Watford,TLH2,itl2,Bedfordshire and Hertfordshire
+E07000103,Watford,TLH23,itl3,Hertfordshire CC
+E07000105,Ashford,TLJ,itl1,South East (England)
+E07000105,Ashford,TLJ4,itl2,Kent
+E07000105,Ashford,TLJ45,itl3,Mid Kent
+E07000106,Canterbury,TLJ,itl1,South East (England)
+E07000106,Canterbury,TLJ4,itl2,Kent
+E07000106,Canterbury,TLJ44,itl3,East Kent
+E07000107,Dartford,TLJ,itl1,South East (England)
+E07000107,Dartford,TLJ4,itl2,Kent
+E07000107,Dartford,TLJ43,itl3,Kent Thames Gateway
+E07000108,Dover,TLJ,itl1,South East (England)
+E07000108,Dover,TLJ4,itl2,Kent
+E07000108,Dover,TLJ44,itl3,East Kent
+E07000109,Gravesham,TLJ,itl1,South East (England)
+E07000109,Gravesham,TLJ4,itl2,Kent
+E07000109,Gravesham,TLJ43,itl3,Kent Thames Gateway
+E07000110,Maidstone,TLJ,itl1,South East (England)
+E07000110,Maidstone,TLJ4,itl2,Kent
+E07000110,Maidstone,TLJ45,itl3,Mid Kent
+E07000111,Sevenoaks,TLJ,itl1,South East (England)
+E07000111,Sevenoaks,TLJ4,itl2,Kent
+E07000111,Sevenoaks,TLJ46,itl3,West Kent
+E07000112,Folkestone and Hythe,TLJ,itl1,South East (England)
+E07000112,Folkestone and Hythe,TLJ4,itl2,Kent
+E07000112,Folkestone and Hythe,TLJ44,itl3,East Kent
+E07000113,Swale,TLJ,itl1,South East (England)
+E07000113,Swale,TLJ4,itl2,Kent
+E07000113,Swale,TLJ43,itl3,Kent Thames Gateway
+E07000114,Thanet,TLJ,itl1,South East (England)
+E07000114,Thanet,TLJ4,itl2,Kent
+E07000114,Thanet,TLJ44,itl3,East Kent
+E07000115,Tonbridge and Malling,TLJ,itl1,South East (England)
+E07000115,Tonbridge and Malling,TLJ4,itl2,Kent
+E07000115,Tonbridge and Malling,TLJ46,itl3,West Kent
+E07000116,Tunbridge Wells,TLJ,itl1,South East (England)
+E07000116,Tunbridge Wells,TLJ4,itl2,Kent
+E07000116,Tunbridge Wells,TLJ46,itl3,West Kent
+E07000117,Burnley,TLD,itl1,North West (England)
+E07000117,Burnley,TLD4,itl2,Lancashire
+E07000117,Burnley,TLD46,itl3,East Lancashire
+E07000118,Chorley,TLD,itl1,North West (England)
+E07000118,Chorley,TLD4,itl2,Lancashire
+E07000118,Chorley,TLD47,itl3,Chorley and West Lancashire
+E07000119,Fylde,TLD,itl1,North West (England)
+E07000119,Fylde,TLD4,itl2,Lancashire
+E07000119,Fylde,TLD45,itl3,Mid Lancashire
+E07000120,Hyndburn,TLD,itl1,North West (England)
+E07000120,Hyndburn,TLD4,itl2,Lancashire
+E07000120,Hyndburn,TLD46,itl3,East Lancashire
+E07000121,Lancaster,TLD,itl1,North West (England)
+E07000121,Lancaster,TLD4,itl2,Lancashire
+E07000121,Lancaster,TLD44,itl3,Lancaster and Wyre
+E07000122,Pendle,TLD,itl1,North West (England)
+E07000122,Pendle,TLD4,itl2,Lancashire
+E07000122,Pendle,TLD46,itl3,East Lancashire
+E07000123,Preston,TLD,itl1,North West (England)
+E07000123,Preston,TLD4,itl2,Lancashire
+E07000123,Preston,TLD45,itl3,Mid Lancashire
+E07000124,Ribble Valley,TLD,itl1,North West (England)
+E07000124,Ribble Valley,TLD4,itl2,Lancashire
+E07000124,Ribble Valley,TLD45,itl3,Mid Lancashire
+E07000125,Rossendale,TLD,itl1,North West (England)
+E07000125,Rossendale,TLD4,itl2,Lancashire
+E07000125,Rossendale,TLD46,itl3,East Lancashire
+E07000126,South Ribble,TLD,itl1,North West (England)
+E07000126,South Ribble,TLD4,itl2,Lancashire
+E07000126,South Ribble,TLD45,itl3,Mid Lancashire
+E07000127,West Lancashire,TLD,itl1,North West (England)
+E07000127,West Lancashire,TLD4,itl2,Lancashire
+E07000127,West Lancashire,TLD47,itl3,Chorley and West Lancashire
+E07000128,Wyre,TLD,itl1,North West (England)
+E07000128,Wyre,TLD4,itl2,Lancashire
+E07000128,Wyre,TLD44,itl3,Lancaster and Wyre
+E07000129,Blaby,TLF,itl1,East Midlands (England)
+E07000129,Blaby,TLF2,itl2,"Leicestershire, Rutland and Northamptonshire"
+E07000129,Blaby,TLF22,itl3,Leicestershire CC and Rutland
+E07000130,Charnwood,TLF,itl1,East Midlands (England)
+E07000130,Charnwood,TLF2,itl2,"Leicestershire, Rutland and Northamptonshire"
+E07000130,Charnwood,TLF22,itl3,Leicestershire CC and Rutland
+E07000131,Harborough,TLF,itl1,East Midlands (England)
+E07000131,Harborough,TLF2,itl2,"Leicestershire, Rutland and Northamptonshire"
+E07000131,Harborough,TLF22,itl3,Leicestershire CC and Rutland
+E07000132,Hinckley and Bosworth,TLF,itl1,East Midlands (England)
+E07000132,Hinckley and Bosworth,TLF2,itl2,"Leicestershire, Rutland and Northamptonshire"
+E07000132,Hinckley and Bosworth,TLF22,itl3,Leicestershire CC and Rutland
+E07000133,Melton,TLF,itl1,East Midlands (England)
+E07000133,Melton,TLF2,itl2,"Leicestershire, Rutland and Northamptonshire"
+E07000133,Melton,TLF22,itl3,Leicestershire CC and Rutland
+E07000134,North West Leicestershire,TLF,itl1,East Midlands (England)
+E07000134,North West Leicestershire,TLF2,itl2,"Leicestershire, Rutland and Northamptonshire"
+E07000134,North West Leicestershire,TLF22,itl3,Leicestershire CC and Rutland
+E07000135,Oadby and Wigston,TLF,itl1,East Midlands (England)
+E07000135,Oadby and Wigston,TLF2,itl2,"Leicestershire, Rutland and Northamptonshire"
+E07000135,Oadby and Wigston,TLF22,itl3,Leicestershire CC and Rutland
+E07000136,Boston,TLF,itl1,East Midlands (England)
+E07000136,Boston,TLF3,itl2,Lincolnshire
+E07000136,Boston,TLF30,itl3,Lincolnshire CC
+E07000137,East Lindsey,TLF,itl1,East Midlands (England)
+E07000137,East Lindsey,TLF3,itl2,Lincolnshire
+E07000137,East Lindsey,TLF30,itl3,Lincolnshire CC
+E07000138,Lincoln,TLF,itl1,East Midlands (England)
+E07000138,Lincoln,TLF3,itl2,Lincolnshire
+E07000138,Lincoln,TLF30,itl3,Lincolnshire CC
+E07000139,North Kesteven,TLF,itl1,East Midlands (England)
+E07000139,North Kesteven,TLF3,itl2,Lincolnshire
+E07000139,North Kesteven,TLF30,itl3,Lincolnshire CC
+E07000140,South Holland,TLF,itl1,East Midlands (England)
+E07000140,South Holland,TLF3,itl2,Lincolnshire
+E07000140,South Holland,TLF30,itl3,Lincolnshire CC
+E07000141,South Kesteven,TLF,itl1,East Midlands (England)
+E07000141,South Kesteven,TLF3,itl2,Lincolnshire
+E07000141,South Kesteven,TLF30,itl3,Lincolnshire CC
+E07000142,West Lindsey,TLF,itl1,East Midlands (England)
+E07000142,West Lindsey,TLF3,itl2,Lincolnshire
+E07000142,West Lindsey,TLF30,itl3,Lincolnshire CC
+E07000143,Breckland,TLH,itl1,East
+E07000143,Breckland,TLH1,itl2,East Anglia
+E07000143,Breckland,TLH17,itl3,Breckland and South Norfolk
+E07000144,Broadland,TLH,itl1,East
+E07000144,Broadland,TLH1,itl2,East Anglia
+E07000144,Broadland,TLH15,itl3,Norwich and East Norfolk
+E07000145,Great Yarmouth,TLH,itl1,East
+E07000145,Great Yarmouth,TLH1,itl2,East Anglia
+E07000145,Great Yarmouth,TLH15,itl3,Norwich and East Norfolk
+E07000146,King's Lynn and West Norfolk,TLH,itl1,East
+E07000146,King's Lynn and West Norfolk,TLH1,itl2,East Anglia
+E07000146,King's Lynn and West Norfolk,TLH16,itl3,North and West Norfolk
+E07000147,North Norfolk,TLH,itl1,East
+E07000147,North Norfolk,TLH1,itl2,East Anglia
+E07000147,North Norfolk,TLH16,itl3,North and West Norfolk
+E07000148,Norwich,TLH,itl1,East
+E07000148,Norwich,TLH1,itl2,East Anglia
+E07000148,Norwich,TLH15,itl3,Norwich and East Norfolk
+E07000149,South Norfolk,TLH,itl1,East
+E07000149,South Norfolk,TLH1,itl2,East Anglia
+E07000149,South Norfolk,TLH17,itl3,Breckland and South Norfolk
+E07000170,Ashfield,TLF,itl1,East Midlands (England)
+E07000170,Ashfield,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000170,Ashfield,TLF15,itl3,North Nottinghamshire
+E07000171,Bassetlaw,TLF,itl1,East Midlands (England)
+E07000171,Bassetlaw,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000171,Bassetlaw,TLF15,itl3,North Nottinghamshire
+E07000172,Broxtowe,TLF,itl1,East Midlands (England)
+E07000172,Broxtowe,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000172,Broxtowe,TLF16,itl3,South Nottinghamshire
+E07000173,Gedling,TLF,itl1,East Midlands (England)
+E07000173,Gedling,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000173,Gedling,TLF16,itl3,South Nottinghamshire
+E07000174,Mansfield,TLF,itl1,East Midlands (England)
+E07000174,Mansfield,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000174,Mansfield,TLF15,itl3,North Nottinghamshire
+E07000175,Newark and Sherwood,TLF,itl1,East Midlands (England)
+E07000175,Newark and Sherwood,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000175,Newark and Sherwood,TLF15,itl3,North Nottinghamshire
+E07000176,Rushcliffe,TLF,itl1,East Midlands (England)
+E07000176,Rushcliffe,TLF1,itl2,Derbyshire and Nottinghamshire
+E07000176,Rushcliffe,TLF16,itl3,South Nottinghamshire
+E07000177,Cherwell,TLJ,itl1,South East (England)
+E07000177,Cherwell,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E07000177,Cherwell,TLJ14,itl3,Oxfordshire CC
+E07000178,Oxford,TLJ,itl1,South East (England)
+E07000178,Oxford,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E07000178,Oxford,TLJ14,itl3,Oxfordshire CC
+E07000179,South Oxfordshire,TLJ,itl1,South East (England)
+E07000179,South Oxfordshire,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E07000179,South Oxfordshire,TLJ14,itl3,Oxfordshire CC
+E07000180,Vale of White Horse,TLJ,itl1,South East (England)
+E07000180,Vale of White Horse,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E07000180,Vale of White Horse,TLJ14,itl3,Oxfordshire CC
+E07000181,West Oxfordshire,TLJ,itl1,South East (England)
+E07000181,West Oxfordshire,TLJ1,itl2,"Berkshire, Buckinghamshire and Oxfordshire"
+E07000181,West Oxfordshire,TLJ14,itl3,Oxfordshire CC
+E07000192,Cannock Chase,TLG,itl1,West Midlands (England)
+E07000192,Cannock Chase,TLG2,itl2,Shropshire and Staffordshire
+E07000192,Cannock Chase,TLG24,itl3,Staffordshire CC
+E07000193,East Staffordshire,TLG,itl1,West Midlands (England)
+E07000193,East Staffordshire,TLG2,itl2,Shropshire and Staffordshire
+E07000193,East Staffordshire,TLG24,itl3,Staffordshire CC
+E07000194,Lichfield,TLG,itl1,West Midlands (England)
+E07000194,Lichfield,TLG2,itl2,Shropshire and Staffordshire
+E07000194,Lichfield,TLG24,itl3,Staffordshire CC
+E07000195,Newcastle-under-Lyme,TLG,itl1,West Midlands (England)
+E07000195,Newcastle-under-Lyme,TLG2,itl2,Shropshire and Staffordshire
+E07000195,Newcastle-under-Lyme,TLG24,itl3,Staffordshire CC
+E07000196,South Staffordshire,TLG,itl1,West Midlands (England)
+E07000196,South Staffordshire,TLG2,itl2,Shropshire and Staffordshire
+E07000196,South Staffordshire,TLG24,itl3,Staffordshire CC
+E07000197,Stafford,TLG,itl1,West Midlands (England)
+E07000197,Stafford,TLG2,itl2,Shropshire and Staffordshire
+E07000197,Stafford,TLG24,itl3,Staffordshire CC
+E07000198,Staffordshire Moorlands,TLG,itl1,West Midlands (England)
+E07000198,Staffordshire Moorlands,TLG2,itl2,Shropshire and Staffordshire
+E07000198,Staffordshire Moorlands,TLG24,itl3,Staffordshire CC
+E07000199,Tamworth,TLG,itl1,West Midlands (England)
+E07000199,Tamworth,TLG2,itl2,Shropshire and Staffordshire
+E07000199,Tamworth,TLG24,itl3,Staffordshire CC
+E07000200,Babergh,TLH,itl1,East
+E07000200,Babergh,TLH1,itl2,East Anglia
+E07000200,Babergh,TLH14,itl3,Suffolk CC
+E07000202,Ipswich,TLH,itl1,East
+E07000202,Ipswich,TLH1,itl2,East Anglia
+E07000202,Ipswich,TLH14,itl3,Suffolk CC
+E07000203,Mid Suffolk,TLH,itl1,East
+E07000203,Mid Suffolk,TLH1,itl2,East Anglia
+E07000203,Mid Suffolk,TLH14,itl3,Suffolk CC
+E07000207,Elmbridge,TLJ,itl1,South East (England)
+E07000207,Elmbridge,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000207,Elmbridge,TLJ25,itl3,West Surrey
+E07000208,Epsom and Ewell,TLJ,itl1,South East (England)
+E07000208,Epsom and Ewell,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000208,Epsom and Ewell,TLJ26,itl3,East Surrey
+E07000209,Guildford,TLJ,itl1,South East (England)
+E07000209,Guildford,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000209,Guildford,TLJ25,itl3,West Surrey
+E07000210,Mole Valley,TLJ,itl1,South East (England)
+E07000210,Mole Valley,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000210,Mole Valley,TLJ26,itl3,East Surrey
+E07000211,Reigate and Banstead,TLJ,itl1,South East (England)
+E07000211,Reigate and Banstead,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000211,Reigate and Banstead,TLJ26,itl3,East Surrey
+E07000212,Runnymede,TLJ,itl1,South East (England)
+E07000212,Runnymede,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000212,Runnymede,TLJ25,itl3,West Surrey
+E07000213,Spelthorne,TLJ,itl1,South East (England)
+E07000213,Spelthorne,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000213,Spelthorne,TLJ25,itl3,West Surrey
+E07000214,Surrey Heath,TLJ,itl1,South East (England)
+E07000214,Surrey Heath,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000214,Surrey Heath,TLJ25,itl3,West Surrey
+E07000215,Tandridge,TLJ,itl1,South East (England)
+E07000215,Tandridge,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000215,Tandridge,TLJ26,itl3,East Surrey
+E07000216,Waverley,TLJ,itl1,South East (England)
+E07000216,Waverley,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000216,Waverley,TLJ25,itl3,West Surrey
+E07000217,Woking,TLJ,itl1,South East (England)
+E07000217,Woking,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000217,Woking,TLJ25,itl3,West Surrey
+E07000218,North Warwickshire,TLG,itl1,West Midlands (England)
+E07000218,North Warwickshire,TLG1,itl2,"Herefordshire, Worcestershire and Warwickshire"
+E07000218,North Warwickshire,TLG13,itl3,Warwickshire CC
+E07000219,Nuneaton and Bedworth,TLG,itl1,West Midlands (England)
+E07000219,Nuneaton and Bedworth,TLG1,itl2,"Herefordshire, Worcestershire and Warwickshire"
+E07000219,Nuneaton and Bedworth,TLG13,itl3,Warwickshire CC
+E07000220,Rugby,TLG,itl1,West Midlands (England)
+E07000220,Rugby,TLG1,itl2,"Herefordshire, Worcestershire and Warwickshire"
+E07000220,Rugby,TLG13,itl3,Warwickshire CC
+E07000221,Stratford-on-Avon,TLG,itl1,West Midlands (England)
+E07000221,Stratford-on-Avon,TLG1,itl2,"Herefordshire, Worcestershire and Warwickshire"
+E07000221,Stratford-on-Avon,TLG13,itl3,Warwickshire CC
+E07000222,Warwick,TLG,itl1,West Midlands (England)
+E07000222,Warwick,TLG1,itl2,"Herefordshire, Worcestershire and Warwickshire"
+E07000222,Warwick,TLG13,itl3,Warwickshire CC
+E07000223,Adur,TLJ,itl1,South East (England)
+E07000223,Adur,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000223,Adur,TLJ27,itl3,West Sussex (South West)
+E07000224,Arun,TLJ,itl1,South East (England)
+E07000224,Arun,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000224,Arun,TLJ27,itl3,West Sussex (South West)
+E07000225,Chichester,TLJ,itl1,South East (England)
+E07000225,Chichester,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000225,Chichester,TLJ27,itl3,West Sussex (South West)
+E07000226,Crawley,TLJ,itl1,South East (England)
+E07000226,Crawley,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000226,Crawley,TLJ28,itl3,West Sussex (North East)
+E07000227,Horsham,TLJ,itl1,South East (England)
+E07000227,Horsham,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000227,Horsham,TLJ28,itl3,West Sussex (North East)
+E07000228,Mid Sussex,TLJ,itl1,South East (England)
+E07000228,Mid Sussex,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000228,Mid Sussex,TLJ28,itl3,West Sussex (North East)
+E07000229,Worthing,TLJ,itl1,South East (England)
+E07000229,Worthing,TLJ2,itl2,"Surrey, East and West Sussex"
+E07000229,Worthing,TLJ27,itl3,West Sussex (South West)
+E07000234,Bromsgrove,TLG,itl1,West Midlands (England)
+E07000234,Bromsgrove,TLG1,itl2,"Herefordshire, Worcestershire and Warwickshire"
+E07000234,Bromsgrove,TLG12,itl3,Worcestershire CC
+E07000235,Malvern Hills,TLG,itl1,West Midlands (England)
+E07000235,Malvern Hills,TLG1,itl2,"Herefordshire, Worcestershire and Warwickshire"
+E07000235,Malvern Hills,TLG12,itl3,Worcestershire CC
+E07000236,Redditch,TLG,itl1,West Midlands (England)
+E07000236,Redditch,TLG1,itl2,"Herefordshire, Worcestershire and Warwickshire"
+E07000236,Redditch,TLG12,itl3,Worcestershire CC
+E07000237,Worcester,TLG,itl1,West Midlands (England)
+E07000237,Worcester,TLG1,itl2,"Herefordshire, Worcestershire and Warwickshire"
+E07000237,Worcester,TLG12,itl3,Worcestershire CC
+E07000238,Wychavon,TLG,itl1,West Midlands (England)
+E07000238,Wychavon,TLG1,itl2,"Herefordshire, Worcestershire and Warwickshire"
+E07000238,Wychavon,TLG12,itl3,Worcestershire CC
+E07000239,Wyre Forest,TLG,itl1,West Midlands (England)
+E07000239,Wyre Forest,TLG1,itl2,"Herefordshire, Worcestershire and Warwickshire"
+E07000239,Wyre Forest,TLG12,itl3,Worcestershire CC
+E07000240,St Albans,TLH,itl1,East
+E07000240,St Albans,TLH2,itl2,Bedfordshire and Hertfordshire
+E07000240,St Albans,TLH23,itl3,Hertfordshire CC
+E07000241,Welwyn Hatfield,TLH,itl1,East
+E07000241,Welwyn Hatfield,TLH2,itl2,Bedfordshire and Hertfordshire
+E07000241,Welwyn Hatfield,TLH23,itl3,Hertfordshire CC
+E07000242,East Hertfordshire,TLH,itl1,East
+E07000242,East Hertfordshire,TLH2,itl2,Bedfordshire and Hertfordshire
+E07000242,East Hertfordshire,TLH23,itl3,Hertfordshire CC
+E07000243,Stevenage,TLH,itl1,East
+E07000243,Stevenage,TLH2,itl2,Bedfordshire and Hertfordshire
+E07000243,Stevenage,TLH23,itl3,Hertfordshire CC
+E07000244,East Suffolk,TLH,itl1,East
+E07000244,East Suffolk,TLH1,itl2,East Anglia
+E07000244,East Suffolk,TLH14,itl3,Suffolk CC
+E07000245,West Suffolk,TLH,itl1,East
+E07000245,West Suffolk,TLH1,itl2,East Anglia
+E07000245,West Suffolk,TLH14,itl3,Suffolk CC
+E08000001,Bolton,TLD,itl1,North West (England)
+E08000001,Bolton,TLD3,itl2,Greater Manchester
+E08000001,Bolton,TLD36,itl3,Greater Manchester North West
+E08000002,Bury,TLD,itl1,North West (England)
+E08000002,Bury,TLD3,itl2,Greater Manchester
+E08000002,Bury,TLD37,itl3,Greater Manchester North East
+E08000003,Manchester,TLD,itl1,North West (England)
+E08000003,Manchester,TLD3,itl2,Greater Manchester
+E08000003,Manchester,TLD33,itl3,Manchester
+E08000004,Oldham,TLD,itl1,North West (England)
+E08000004,Oldham,TLD3,itl2,Greater Manchester
+E08000004,Oldham,TLD37,itl3,Greater Manchester North East
+E08000005,Rochdale,TLD,itl1,North West (England)
+E08000005,Rochdale,TLD3,itl2,Greater Manchester
+E08000005,Rochdale,TLD37,itl3,Greater Manchester North East
+E08000006,Salford,TLD,itl1,North West (England)
+E08000006,Salford,TLD3,itl2,Greater Manchester
+E08000006,Salford,TLD34,itl3,Greater Manchester South West
+E08000007,Stockport,TLD,itl1,North West (England)
+E08000007,Stockport,TLD3,itl2,Greater Manchester
+E08000007,Stockport,TLD35,itl3,Greater Manchester South East
+E08000008,Tameside,TLD,itl1,North West (England)
+E08000008,Tameside,TLD3,itl2,Greater Manchester
+E08000008,Tameside,TLD35,itl3,Greater Manchester South East
+E08000009,Trafford,TLD,itl1,North West (England)
+E08000009,Trafford,TLD3,itl2,Greater Manchester
+E08000009,Trafford,TLD34,itl3,Greater Manchester South West
+E08000010,Wigan,TLD,itl1,North West (England)
+E08000010,Wigan,TLD3,itl2,Greater Manchester
+E08000010,Wigan,TLD36,itl3,Greater Manchester North West
+E08000011,Knowsley,TLD,itl1,North West (England)
+E08000011,Knowsley,TLD7,itl2,Merseyside
+E08000011,Knowsley,TLD71,itl3,East Merseyside
+E08000012,Liverpool,TLD,itl1,North West (England)
+E08000012,Liverpool,TLD7,itl2,Merseyside
+E08000012,Liverpool,TLD72,itl3,Liverpool
+E08000013,St. Helens,TLD,itl1,North West (England)
+E08000013,St. Helens,TLD7,itl2,Merseyside
+E08000013,St. Helens,TLD71,itl3,East Merseyside
+E08000014,Sefton,TLD,itl1,North West (England)
+E08000014,Sefton,TLD7,itl2,Merseyside
+E08000014,Sefton,TLD73,itl3,Sefton
+E08000015,Wirral,TLD,itl1,North West (England)
+E08000015,Wirral,TLD7,itl2,Merseyside
+E08000015,Wirral,TLD74,itl3,Wirral
+E08000016,Barnsley,TLE,itl1,Yorkshire and The Humber
+E08000016,Barnsley,TLE3,itl2,South Yorkshire
+E08000016,Barnsley,TLE31,itl3,"Barnsley, Doncaster and Rotherham"
+E08000017,Doncaster,TLE,itl1,Yorkshire and The Humber
+E08000017,Doncaster,TLE3,itl2,South Yorkshire
+E08000017,Doncaster,TLE31,itl3,"Barnsley, Doncaster and Rotherham"
+E08000018,Rotherham,TLE,itl1,Yorkshire and The Humber
+E08000018,Rotherham,TLE3,itl2,South Yorkshire
+E08000018,Rotherham,TLE31,itl3,"Barnsley, Doncaster and Rotherham"
+E08000019,Sheffield,TLE,itl1,Yorkshire and The Humber
+E08000019,Sheffield,TLE3,itl2,South Yorkshire
+E08000019,Sheffield,TLE32,itl3,Sheffield
+E08000021,Newcastle upon Tyne,TLC,itl1,North East (England)
+E08000021,Newcastle upon Tyne,TLC2,itl2,"Northumberland, and Tyne and Wear"
+E08000021,Newcastle upon Tyne,TLC22,itl3,Tyneside
+E08000022,North Tyneside,TLC,itl1,North East (England)
+E08000022,North Tyneside,TLC2,itl2,"Northumberland, and Tyne and Wear"
+E08000022,North Tyneside,TLC22,itl3,Tyneside
+E08000023,South Tyneside,TLC,itl1,North East (England)
+E08000023,South Tyneside,TLC2,itl2,"Northumberland, and Tyne and Wear"
+E08000023,South Tyneside,TLC22,itl3,Tyneside
+E08000024,Sunderland,TLC,itl1,North East (England)
+E08000024,Sunderland,TLC2,itl2,"Northumberland, and Tyne and Wear"
+E08000024,Sunderland,TLC23,itl3,Sunderland
+E08000025,Birmingham,TLG,itl1,West Midlands (England)
+E08000025,Birmingham,TLG3,itl2,West Midlands
+E08000025,Birmingham,TLG31,itl3,Birmingham
+E08000026,Coventry,TLG,itl1,West Midlands (England)
+E08000026,Coventry,TLG3,itl2,West Midlands
+E08000026,Coventry,TLG33,itl3,Coventry
+E08000027,Dudley,TLG,itl1,West Midlands (England)
+E08000027,Dudley,TLG3,itl2,West Midlands
+E08000027,Dudley,TLG36,itl3,Dudley
+E08000028,Sandwell,TLG,itl1,West Midlands (England)
+E08000028,Sandwell,TLG3,itl2,West Midlands
+E08000028,Sandwell,TLG37,itl3,Sandwell
+E08000029,Solihull,TLG,itl1,West Midlands (England)
+E08000029,Solihull,TLG3,itl2,West Midlands
+E08000029,Solihull,TLG32,itl3,Solihull
+E08000030,Walsall,TLG,itl1,West Midlands (England)
+E08000030,Walsall,TLG3,itl2,West Midlands
+E08000030,Walsall,TLG38,itl3,Walsall
+E08000031,Wolverhampton,TLG,itl1,West Midlands (England)
+E08000031,Wolverhampton,TLG3,itl2,West Midlands
+E08000031,Wolverhampton,TLG39,itl3,Wolverhampton
+E08000032,Bradford,TLE,itl1,Yorkshire and The Humber
+E08000032,Bradford,TLE4,itl2,West Yorkshire
+E08000032,Bradford,TLE41,itl3,Bradford
+E08000033,Calderdale,TLE,itl1,Yorkshire and The Humber
+E08000033,Calderdale,TLE4,itl2,West Yorkshire
+E08000033,Calderdale,TLE44,itl3,Calderdale and Kirklees
+E08000034,Kirklees,TLE,itl1,Yorkshire and The Humber
+E08000034,Kirklees,TLE4,itl2,West Yorkshire
+E08000034,Kirklees,TLE44,itl3,Calderdale and Kirklees
+E08000035,Leeds,TLE,itl1,Yorkshire and The Humber
+E08000035,Leeds,TLE4,itl2,West Yorkshire
+E08000035,Leeds,TLE42,itl3,Leeds
+E08000036,Wakefield,TLE,itl1,Yorkshire and The Humber
+E08000036,Wakefield,TLE4,itl2,West Yorkshire
+E08000036,Wakefield,TLE45,itl3,Wakefield
+E08000037,Gateshead,TLC,itl1,North East (England)
+E08000037,Gateshead,TLC2,itl2,"Northumberland, and Tyne and Wear"
+E08000037,Gateshead,TLC22,itl3,Tyneside
+E09000001,City of London,TLI,itl1,London
+E09000001,City of London,TLI3,itl2,Inner London - West
+E09000001,City of London,TLI31,itl3,Camden and City of London
+E09000002,Barking and Dagenham,TLI,itl1,London
+E09000002,Barking and Dagenham,TLI5,itl2,Outer London - East and North East
+E09000002,Barking and Dagenham,TLI52,itl3,Barking & Dagenham and Havering
+E09000003,Barnet,TLI,itl1,London
+E09000003,Barnet,TLI7,itl2,Outer London - West and North West
+E09000003,Barnet,TLI71,itl3,Barnet
+E09000004,Bexley,TLI,itl1,London
+E09000004,Bexley,TLI5,itl2,Outer London - East and North East
+E09000004,Bexley,TLI51,itl3,Bexley and Greenwich
+E09000005,Brent,TLI,itl1,London
+E09000005,Brent,TLI7,itl2,Outer London - West and North West
+E09000005,Brent,TLI72,itl3,Brent
+E09000006,Bromley,TLI,itl1,London
+E09000006,Bromley,TLI6,itl2,Outer London - South
+E09000006,Bromley,TLI61,itl3,Bromley
+E09000007,Camden,TLI,itl1,London
+E09000007,Camden,TLI3,itl2,Inner London - West
+E09000007,Camden,TLI31,itl3,Camden and City of London
+E09000008,Croydon,TLI,itl1,London
+E09000008,Croydon,TLI6,itl2,Outer London - South
+E09000008,Croydon,TLI62,itl3,Croydon
+E09000009,Ealing,TLI,itl1,London
+E09000009,Ealing,TLI7,itl2,Outer London - West and North West
+E09000009,Ealing,TLI73,itl3,Ealing
+E09000010,Enfield,TLI,itl1,London
+E09000010,Enfield,TLI5,itl2,Outer London - East and North East
+E09000010,Enfield,TLI54,itl3,Enfield
+E09000011,Greenwich,TLI,itl1,London
+E09000011,Greenwich,TLI5,itl2,Outer London - East and North East
+E09000011,Greenwich,TLI51,itl3,Bexley and Greenwich
+E09000012,Hackney,TLI,itl1,London
+E09000012,Hackney,TLI4,itl2,Inner London - East
+E09000012,Hackney,TLI41,itl3,Hackney and Newham
+E09000013,Hammersmith and Fulham,TLI,itl1,London
+E09000013,Hammersmith and Fulham,TLI3,itl2,Inner London - West
+E09000013,Hammersmith and Fulham,TLI33,itl3,Kensington & Chelsea and Hammersmith & Fulham
+E09000014,Haringey,TLI,itl1,London
+E09000014,Haringey,TLI4,itl2,Inner London - East
+E09000014,Haringey,TLI43,itl3,Haringey and Islington
+E09000015,Harrow,TLI,itl1,London
+E09000015,Harrow,TLI7,itl2,Outer London - West and North West
+E09000015,Harrow,TLI74,itl3,Harrow and Hillingdon
+E09000016,Havering,TLI,itl1,London
+E09000016,Havering,TLI5,itl2,Outer London - East and North East
+E09000016,Havering,TLI52,itl3,Barking & Dagenham and Havering
+E09000017,Hillingdon,TLI,itl1,London
+E09000017,Hillingdon,TLI7,itl2,Outer London - West and North West
+E09000017,Hillingdon,TLI74,itl3,Harrow and Hillingdon
+E09000018,Hounslow,TLI,itl1,London
+E09000018,Hounslow,TLI7,itl2,Outer London - West and North West
+E09000018,Hounslow,TLI75,itl3,Hounslow and Richmond upon Thames
+E09000019,Islington,TLI,itl1,London
+E09000019,Islington,TLI4,itl2,Inner London - East
+E09000019,Islington,TLI43,itl3,Haringey and Islington
+E09000020,Kensington and Chelsea,TLI,itl1,London
+E09000020,Kensington and Chelsea,TLI3,itl2,Inner London - West
+E09000020,Kensington and Chelsea,TLI33,itl3,Kensington & Chelsea and Hammersmith & Fulham
+E09000021,Kingston upon Thames,TLI,itl1,London
+E09000021,Kingston upon Thames,TLI6,itl2,Outer London - South
+E09000021,Kingston upon Thames,TLI63,itl3,"Merton, Kingston upon Thames and Sutton"
+E09000022,Lambeth,TLI,itl1,London
+E09000022,Lambeth,TLI4,itl2,Inner London - East
+E09000022,Lambeth,TLI45,itl3,Lambeth
+E09000023,Lewisham,TLI,itl1,London
+E09000023,Lewisham,TLI4,itl2,Inner London - East
+E09000023,Lewisham,TLI44,itl3,Lewisham and Southwark
+E09000024,Merton,TLI,itl1,London
+E09000024,Merton,TLI6,itl2,Outer London - South
+E09000024,Merton,TLI63,itl3,"Merton, Kingston upon Thames and Sutton"
+E09000025,Newham,TLI,itl1,London
+E09000025,Newham,TLI4,itl2,Inner London - East
+E09000025,Newham,TLI41,itl3,Hackney and Newham
+E09000026,Redbridge,TLI,itl1,London
+E09000026,Redbridge,TLI5,itl2,Outer London - East and North East
+E09000026,Redbridge,TLI53,itl3,Redbridge and Waltham Forest
+E09000027,Richmond upon Thames,TLI,itl1,London
+E09000027,Richmond upon Thames,TLI7,itl2,Outer London - West and North West
+E09000027,Richmond upon Thames,TLI75,itl3,Hounslow and Richmond upon Thames
+E09000028,Southwark,TLI,itl1,London
+E09000028,Southwark,TLI4,itl2,Inner London - East
+E09000028,Southwark,TLI44,itl3,Lewisham and Southwark
+E09000029,Sutton,TLI,itl1,London
+E09000029,Sutton,TLI6,itl2,Outer London - South
+E09000029,Sutton,TLI63,itl3,"Merton, Kingston upon Thames and Sutton"
+E09000030,Tower Hamlets,TLI,itl1,London
+E09000030,Tower Hamlets,TLI4,itl2,Inner London - East
+E09000030,Tower Hamlets,TLI42,itl3,Tower Hamlets
+E09000031,Waltham Forest,TLI,itl1,London
+E09000031,Waltham Forest,TLI5,itl2,Outer London - East and North East
+E09000031,Waltham Forest,TLI53,itl3,Redbridge and Waltham Forest
+E09000032,Wandsworth,TLI,itl1,London
+E09000032,Wandsworth,TLI3,itl2,Inner London - West
+E09000032,Wandsworth,TLI34,itl3,Wandsworth
+E09000033,Westminster,TLI,itl1,London
+E09000033,Westminster,TLI3,itl2,Inner London - West
+E09000033,Westminster,TLI32,itl3,Westminster
+N09000001,Antrim and Newtownabbey,TLN,itl1,Northern Ireland
+N09000001,Antrim and Newtownabbey,TLN0,itl2,Northern Ireland
+N09000001,Antrim and Newtownabbey,TLN0D,itl3,Antrim and Newtownabbey
+N09000002,"Armagh City, Banbridge and Craigavon",TLN,itl1,Northern Ireland
+N09000002,"Armagh City, Banbridge and Craigavon",TLN0,itl2,Northern Ireland
+N09000002,"Armagh City, Banbridge and Craigavon",TLN07,itl3,"Armagh City, Banbridge and Craigavon"
+N09000003,Belfast,TLN,itl1,Northern Ireland
+N09000003,Belfast,TLN0,itl2,Northern Ireland
+N09000003,Belfast,TLN06,itl3,Belfast
+N09000004,Causeway Coast and Glens,TLN,itl1,Northern Ireland
+N09000004,Causeway Coast and Glens,TLN0,itl2,Northern Ireland
+N09000004,Causeway Coast and Glens,TLN0C,itl3,Causeway Coast and Glens
+N09000005,Derry City and Strabane,TLN,itl1,Northern Ireland
+N09000005,Derry City and Strabane,TLN0,itl2,Northern Ireland
+N09000005,Derry City and Strabane,TLN0A,itl3,Derry City and Strabane
+N09000006,Fermanagh and Omagh,TLN,itl1,Northern Ireland
+N09000006,Fermanagh and Omagh,TLN0,itl2,Northern Ireland
+N09000006,Fermanagh and Omagh,TLN0G,itl3,Fermanagh and Omagh
+N09000007,Lisburn and Castlereagh,TLN,itl1,Northern Ireland
+N09000007,Lisburn and Castlereagh,TLN0,itl2,Northern Ireland
+N09000007,Lisburn and Castlereagh,TLN0E,itl3,Lisburn and Castlereagh
+N09000008,Mid and East Antrim,TLN,itl1,Northern Ireland
+N09000008,Mid and East Antrim,TLN0,itl2,Northern Ireland
+N09000008,Mid and East Antrim,TLN0F,itl3,Mid and East Antrim
+N09000009,Mid Ulster,TLN,itl1,Northern Ireland
+N09000009,Mid Ulster,TLN0,itl2,Northern Ireland
+N09000009,Mid Ulster,TLN0B,itl3,Mid Ulster
+N09000010,"Newry, Mourne and Down",TLN,itl1,Northern Ireland
+N09000010,"Newry, Mourne and Down",TLN0,itl2,Northern Ireland
+N09000010,"Newry, Mourne and Down",TLN08,itl3,"Newry, Mourne and Down"
+N09000011,Ards and North Down,TLN,itl1,Northern Ireland
+N09000011,Ards and North Down,TLN0,itl2,Northern Ireland
+N09000011,Ards and North Down,TLN09,itl3,Ards and North Down
+S12000005,Clackmannanshire,TLM,itl1,Scotland
+S12000005,Clackmannanshire,TLM7,itl2,Eastern Scotland
+S12000005,Clackmannanshire,TLM72,itl3,Clackmannanshire and Fife
+S12000006,Dumfries and Galloway,TLM,itl1,Scotland
+S12000006,Dumfries and Galloway,TLM9,itl2,Southern Scotland
+S12000006,Dumfries and Galloway,TLM92,itl3,Dumfries and Galloway
+S12000008,East Ayrshire,TLM,itl1,Scotland
+S12000008,East Ayrshire,TLM9,itl2,Southern Scotland
+S12000008,East Ayrshire,TLM93,itl3,East Ayrshire and North Ayrshire mainland
+S12000010,East Lothian,TLM,itl1,Scotland
+S12000010,East Lothian,TLM7,itl2,Eastern Scotland
+S12000010,East Lothian,TLM73,itl3,East Lothian and Midlothian
+S12000011,East Renfrewshire,TLM,itl1,Scotland
+S12000011,East Renfrewshire,TLM8,itl2,West Central Scotland
+S12000011,East Renfrewshire,TLM83,itl3,"Inverclyde, East Renfrewshire, and Renfrewshire"
+S12000013,Na h-Eileanan Siar,TLM,itl1,Scotland
+S12000013,Na h-Eileanan Siar,TLM6,itl2,Highlands and Islands
+S12000013,Na h-Eileanan Siar,TLM64,itl3,Na h-Eileanan Siar
+S12000014,Falkirk,TLM,itl1,Scotland
+S12000014,Falkirk,TLM7,itl2,Eastern Scotland
+S12000014,Falkirk,TLM76,itl3,Falkirk
+S12000017,Highland,TLM,itl1,Scotland
+S12000017,Highland,TLM6,itl2,Highlands and Islands
+S12000017,Highland,TLM61,itl3,"Caithness and Sutherland, and Ross and Cromarty"
+S12000017,Highland,TLM62,itl3,"Inverness and Nairn, Moray, and Badenoch and Strathspey"
+S12000017,Highland,TLM63,itl3,"Lochaber, Skye and Lochalsh, Arran and Cumbrae, and Argyll and Bute"
+S12000018,Inverclyde,TLM,itl1,Scotland
+S12000018,Inverclyde,TLM8,itl2,West Central Scotland
+S12000018,Inverclyde,TLM83,itl3,"Inverclyde, East Renfrewshire, and Renfrewshire"
+S12000019,Midlothian,TLM,itl1,Scotland
+S12000019,Midlothian,TLM7,itl2,Eastern Scotland
+S12000019,Midlothian,TLM73,itl3,East Lothian and Midlothian
+S12000020,Moray,TLM,itl1,Scotland
+S12000020,Moray,TLM6,itl2,Highlands and Islands
+S12000020,Moray,TLM62,itl3,"Inverness and Nairn, Moray, and Badenoch and Strathspey"
+S12000021,North Ayrshire,TLM,itl1,Scotland
+S12000021,North Ayrshire,TLM6,itl2,Highlands and Islands
+S12000021,North Ayrshire,TLM9,itl2,Southern Scotland
+S12000021,North Ayrshire,TLM63,itl3,"Lochaber, Skye and Lochalsh, Arran and Cumbrae, and Argyll and Bute"
+S12000021,North Ayrshire,TLM93,itl3,East Ayrshire and North Ayrshire mainland
+S12000023,Orkney Islands,TLM,itl1,Scotland
+S12000023,Orkney Islands,TLM6,itl2,Highlands and Islands
+S12000023,Orkney Islands,TLM65,itl3,Orkney Islands
+S12000026,Scottish Borders,TLM,itl1,Scotland
+S12000026,Scottish Borders,TLM9,itl2,Southern Scotland
+S12000026,Scottish Borders,TLM91,itl3,Scottish Borders
+S12000027,Shetland Islands,TLM,itl1,Scotland
+S12000027,Shetland Islands,TLM6,itl2,Highlands and Islands
+S12000027,Shetland Islands,TLM66,itl3,Shetland Islands
+S12000028,South Ayrshire,TLM,itl1,Scotland
+S12000028,South Ayrshire,TLM9,itl2,Southern Scotland
+S12000028,South Ayrshire,TLM94,itl3,South Ayrshire
+S12000029,South Lanarkshire,TLM,itl1,Scotland
+S12000029,South Lanarkshire,TLM9,itl2,Southern Scotland
+S12000029,South Lanarkshire,TLM95,itl3,South Lanarkshire
+S12000030,Stirling,TLM,itl1,Scotland
+S12000030,Stirling,TLM7,itl2,Eastern Scotland
+S12000030,Stirling,TLM77,itl3,"Perth and Kinross, and Stirling"
+S12000033,Aberdeen City,TLM,itl1,Scotland
+S12000033,Aberdeen City,TLM5,itl2,North Eastern Scotland
+S12000033,Aberdeen City,TLM50,itl3,Aberdeen City and Aberdeenshire
+S12000034,Aberdeenshire,TLM,itl1,Scotland
+S12000034,Aberdeenshire,TLM5,itl2,North Eastern Scotland
+S12000034,Aberdeenshire,TLM50,itl3,Aberdeen City and Aberdeenshire
+S12000035,Argyll and Bute,TLM,itl1,Scotland
+S12000035,Argyll and Bute,TLM6,itl2,Highlands and Islands
+S12000035,Argyll and Bute,TLM8,itl2,West Central Scotland
+S12000035,Argyll and Bute,TLM63,itl3,"Lochaber, Skye and Lochalsh, Arran and Cumbrae, and Argyll and Bute"
+S12000035,Argyll and Bute,TLM81,itl3,"East Dunbartonshire, West Dunbartonshire, and Helensburgh and Lomond"
+S12000036,City of Edinburgh,TLM,itl1,Scotland
+S12000036,City of Edinburgh,TLM7,itl2,Eastern Scotland
+S12000036,City of Edinburgh,TLM75,itl3,City of Edinburgh
+S12000038,Renfrewshire,TLM,itl1,Scotland
+S12000038,Renfrewshire,TLM8,itl2,West Central Scotland
+S12000038,Renfrewshire,TLM83,itl3,"Inverclyde, East Renfrewshire, and Renfrewshire"
+S12000039,West Dunbartonshire,TLM,itl1,Scotland
+S12000039,West Dunbartonshire,TLM8,itl2,West Central Scotland
+S12000039,West Dunbartonshire,TLM81,itl3,"East Dunbartonshire, West Dunbartonshire, and Helensburgh and Lomond"
+S12000040,West Lothian,TLM,itl1,Scotland
+S12000040,West Lothian,TLM7,itl2,Eastern Scotland
+S12000040,West Lothian,TLM78,itl3,West Lothian
+S12000041,Angus,TLM,itl1,Scotland
+S12000041,Angus,TLM7,itl2,Eastern Scotland
+S12000041,Angus,TLM71,itl3,Angus and Dundee City
+S12000042,Dundee City,TLM,itl1,Scotland
+S12000042,Dundee City,TLM7,itl2,Eastern Scotland
+S12000042,Dundee City,TLM71,itl3,Angus and Dundee City
+S12000045,East Dunbartonshire,TLM,itl1,Scotland
+S12000045,East Dunbartonshire,TLM8,itl2,West Central Scotland
+S12000045,East Dunbartonshire,TLM81,itl3,"East Dunbartonshire, West Dunbartonshire, and Helensburgh and Lomond"
+S12000047,Fife,TLM,itl1,Scotland
+S12000047,Fife,TLM7,itl2,Eastern Scotland
+S12000047,Fife,TLM72,itl3,Clackmannanshire and Fife
+S12000048,Perth and Kinross,TLM,itl1,Scotland
+S12000048,Perth and Kinross,TLM7,itl2,Eastern Scotland
+S12000048,Perth and Kinross,TLM77,itl3,"Perth and Kinross, and Stirling"
+S12000049,Glasgow City,TLM,itl1,Scotland
+S12000049,Glasgow City,TLM8,itl2,West Central Scotland
+S12000049,Glasgow City,TLM82,itl3,Glasgow City
+S12000050,North Lanarkshire,TLM,itl1,Scotland
+S12000050,North Lanarkshire,TLM8,itl2,West Central Scotland
+S12000050,North Lanarkshire,TLM84,itl3,North Lanarkshire
+W06000001,Isle of Anglesey,TLL,itl1,Wales
+W06000001,Isle of Anglesey,TLL1,itl2,West Wales and The Valleys
+W06000001,Isle of Anglesey,TLL11,itl3,Isle of Anglesey
+W06000002,Gwynedd,TLL,itl1,Wales
+W06000002,Gwynedd,TLL1,itl2,West Wales and The Valleys
+W06000002,Gwynedd,TLL12,itl3,Gwynedd
+W06000003,Conwy,TLL,itl1,Wales
+W06000003,Conwy,TLL1,itl2,West Wales and The Valleys
+W06000003,Conwy,TLL13,itl3,Conwy and Denbighshire
+W06000004,Denbighshire,TLL,itl1,Wales
+W06000004,Denbighshire,TLL1,itl2,West Wales and The Valleys
+W06000004,Denbighshire,TLL13,itl3,Conwy and Denbighshire
+W06000005,Flintshire,TLL,itl1,Wales
+W06000005,Flintshire,TLL2,itl2,East Wales
+W06000005,Flintshire,TLL23,itl3,Flintshire and Wrexham
+W06000006,Wrexham,TLL,itl1,Wales
+W06000006,Wrexham,TLL2,itl2,East Wales
+W06000006,Wrexham,TLL23,itl3,Flintshire and Wrexham
+W06000008,Ceredigion,TLL,itl1,Wales
+W06000008,Ceredigion,TLL1,itl2,West Wales and The Valleys
+W06000008,Ceredigion,TLL14,itl3,South West Wales
+W06000009,Pembrokeshire,TLL,itl1,Wales
+W06000009,Pembrokeshire,TLL1,itl2,West Wales and The Valleys
+W06000009,Pembrokeshire,TLL14,itl3,South West Wales
+W06000010,Carmarthenshire,TLL,itl1,Wales
+W06000010,Carmarthenshire,TLL1,itl2,West Wales and The Valleys
+W06000010,Carmarthenshire,TLL14,itl3,South West Wales
+W06000011,Swansea,TLL,itl1,Wales
+W06000011,Swansea,TLL1,itl2,West Wales and The Valleys
+W06000011,Swansea,TLL18,itl3,Swansea
+W06000012,Neath Port Talbot,TLL,itl1,Wales
+W06000012,Neath Port Talbot,TLL1,itl2,West Wales and The Valleys
+W06000012,Neath Port Talbot,TLL17,itl3,Bridgend and Neath Port Talbot
+W06000013,Bridgend,TLL,itl1,Wales
+W06000013,Bridgend,TLL1,itl2,West Wales and The Valleys
+W06000013,Bridgend,TLL17,itl3,Bridgend and Neath Port Talbot
+W06000014,Vale of Glamorgan,TLL,itl1,Wales
+W06000014,Vale of Glamorgan,TLL2,itl2,East Wales
+W06000014,Vale of Glamorgan,TLL22,itl3,Cardiff and Vale of Glamorgan
+W06000015,Cardiff,TLL,itl1,Wales
+W06000015,Cardiff,TLL2,itl2,East Wales
+W06000015,Cardiff,TLL22,itl3,Cardiff and Vale of Glamorgan
+W06000016,Rhondda Cynon Taf,TLL,itl1,Wales
+W06000016,Rhondda Cynon Taf,TLL1,itl2,West Wales and The Valleys
+W06000016,Rhondda Cynon Taf,TLL15,itl3,Central Valleys
+W06000018,Caerphilly,TLL,itl1,Wales
+W06000018,Caerphilly,TLL1,itl2,West Wales and The Valleys
+W06000018,Caerphilly,TLL16,itl3,Gwent Valleys
+W06000019,Blaenau Gwent,TLL,itl1,Wales
+W06000019,Blaenau Gwent,TLL1,itl2,West Wales and The Valleys
+W06000019,Blaenau Gwent,TLL16,itl3,Gwent Valleys
+W06000020,Torfaen,TLL,itl1,Wales
+W06000020,Torfaen,TLL1,itl2,West Wales and The Valleys
+W06000020,Torfaen,TLL16,itl3,Gwent Valleys
+W06000021,Monmouthshire,TLL,itl1,Wales
+W06000021,Monmouthshire,TLL2,itl2,East Wales
+W06000021,Monmouthshire,TLL21,itl3,Monmouthshire and Newport
+W06000022,Newport,TLL,itl1,Wales
+W06000022,Newport,TLL2,itl2,East Wales
+W06000022,Newport,TLL21,itl3,Monmouthshire and Newport
+W06000023,Powys,TLL,itl1,Wales
+W06000023,Powys,TLL2,itl2,East Wales
+W06000023,Powys,TLL24,itl3,Powys
+W06000024,Merthyr Tydfil,TLL,itl1,Wales
+W06000024,Merthyr Tydfil,TLL1,itl2,West Wales and The Valleys
+W06000024,Merthyr Tydfil,TLL15,itl3,Central Valleys

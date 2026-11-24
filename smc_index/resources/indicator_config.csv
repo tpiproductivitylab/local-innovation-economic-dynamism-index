@@ -1,0 +1,19 @@
+indicator_name,dimension,source,transform,window,inverse,provisional,start_year,end_year,status
+firm_entry_rate,Business Dynamism,ONS Business Demography (tpi.io.economy.read_business_demography),moving_average,3,FALSE,FALSE,2018,2023,available
+firm_exit_rate,Business Dynamism,ONS Business Demography (tpi.io.economy.read_business_demography),moving_average,3,FALSE,FALSE,2018,2023,available
+high_growth_firm_rate,Business Dynamism,ONS Business Demography (tpi.io.economy.read_business_demography),moving_average,3,FALSE,FALSE,2018,2023,available
+business_density_growth,Business Dynamism,ONS Business Demography (tpi.io.economy.read_business_demography),regression_slope,,FALSE,FALSE,2018,2023,available
+gva_hour_growth,Business Dynamism,ONS Sub-regional Productivity (tpi.io.economy.read_labour_productivity_la),regression_slope,,FALSE,FALSE,2010,2023,available
+employment_rate,Labour Market Fluidity,GB ONS APS Nomis NM_17_5 variable 45 / NI NISRA LFS ages 16-64,moving_average,3,FALSE,FALSE,2017,2023,available
+part_time_employment_share,Labour Market Fluidity,GB ONS APS Nomis NM_17_5 variable 202 / NI NISRA LFS ages 16-64,moving_average,3,TRUE,FALSE,2017,2023,available
+youth_employment_rate,Labour Market Fluidity,GB ONS APS Nomis NM_17_5 variable 1207 / NI NISRA LFS ages 16-24,moving_average,3,FALSE,FALSE,2017,2023,available
+l4_quals_trend,Labour Market Fluidity,GB ONS APS Nomis NVQ4+/RQF4+ / NI NISRA LFS NVQ4+/RQF4+,regression_slope,,FALSE,FALSE,2017,2023,available
+econ_inactivity_trend,Labour Market Fluidity,GB ONS APS Nomis NM_17_5 variable 111 / NI NISRA LFS ages 16-64,regression_slope,,TRUE,FALSE,2017,2023,available
+patents_per_1000_firms,Innovation and Knowledge,Orbis IP applicant patents mapped to LAD via ONSPD Feb 2026; per active businesses; 3-year moving average lagged one year,lagged_moving_average,3,FALSE,FALSE,2017,2023,available
+innovation_grants_per_1000_firms,Innovation and Knowledge,GtR all-project fractional participant grants by LAD; per active businesses,moving_average,3,FALSE,FALSE,2018,2023,available
+innovation_lq,Innovation and Knowledge,The Data City (data/data_city/inn.csv),level,,FALSE,TRUE,2024,2024,available
+digitalisation_lq,Innovation and Knowledge,The Data City (data/data_city/dig.csv),level,,FALSE,TRUE,2024,2024,available
+housing_completions_per_1000,"Housing, Earnings and Population Mobility","ONS Indicators of House building, UK (index/data/ons_sources/housebuilding_completions.csv)",moving_average,5,FALSE,FALSE,2016,2023,available
+median_earnings_growth,"Housing, Earnings and Population Mobility",ONS ASHE (tpi.io.economy.read_nominal_wages),regression_slope,,FALSE,FALSE,2015,2023,available
+net_internal_migration_rate,"Housing, Earnings and Population Mobility",ONS UK mid-year population estimates MYEB3 components,moving_average,3,FALSE,FALSE,2012,2024,available
+net_international_migration_rate,"Housing, Earnings and Population Mobility",ONS UK mid-year population estimates MYEB3 components,moving_average,3,FALSE,FALSE,2012,2024,available

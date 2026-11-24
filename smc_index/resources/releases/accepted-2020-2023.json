@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "data_release_id": "smc-2020-2023-3975c4b",
+  "source_commit": "3975c4b1bb6e580f8dd8dd706839f2edb3046f7b",
+  "fit_id": "smc-2023-v1",
+  "reference_year": 2023,
+  "fit_manifest_sha256": "f64e4d3fad8e1ebb49fd521bdb4c4f7ebd3a966b98dc527883e8fecf16ae6ed2",
+  "serialization": "utf8_lf",
+  "configuration_sha256": "73aaa84cf4c6f9a202e80b33e701c209ce842e18b64277668ce95f3ec817c936",
+  "inputs": {
+    "tpi_sources/business_demography.csv": "03fb6ea4c2f78faacdd2ccf6dc9a5a911ba67062fe70e447ce597ad06a33092d",
+    "tpi_sources/labour_productivity_la.csv": "5320e39e34b241ec7649dab4fca028b727644b04a45ce149f26a9f78b6b8c6c0",
+    "tpi_sources/nominal_wages.csv": "e7f4a765e21ffc33ac6b2331105a889a76d488a84e826409d5f71f15491d5570",
+    "tpi_sources/population_estimates.csv": "27960fddb962506585415899154545582781c81c354afbca9028a161101e2fcc",
+    "tpi_sources/ITL_dict_2023.csv": "99b5f53ee954706122566c23a87e58bb826cab7b42356864fe24d6a9e0f7a81d",
+    "ons_sources/business_demography_active_business_2017_2023_lad.csv": "518ee600bcdab4ce066a8e1b807d30d973c96faa94d5dbd8888bdd52887d43aa",
+    "ons_sources/housebuilding_completions.csv": "6e6dd2fa530a783c45c1cfe1416e8a31979469f74c7e60b11d2406f829286e00",
+    "ons_sources/mye_components_uk_2011_2024.csv": "9483be5ab700c9b4408618de0ee658bb8a3d19c7ecca497e44a7165daa00880f",
+    "ons_sources/nomis_aps_gb_2017_2023.csv": "16c193d7fca9f1830eb3e5276cfaee276e096f9b8593a7a3135b034aea8450be",
+    "nisra_sources/nisra_lfs_ni_2017_2023.csv": "2313f7ad069272367659c588a58ac487502526ecc9563630e255f2d0e979fb65",
+    "patent_sources/orbis_ip_patents_lad_year.csv": "a7c870d067ddc211e0b5e03cefa6a7f02ea3c7c1818ef4456c90aa5989759f59",
+    "grant_sources/gtr_all_projects_fractional_participant_grants_lad_year.csv": "b5a326a4e17c851744c8654a7850dd9d0f3e805ea679954299b0b26a11b98c57",
+    "geo_sources/itlmapping_2025.csv": "8eed91fbd604215046e94886901dee68f9c92df44b3e36aa596152ad4445bfd0"
+  },
+  "outputs": {
+    "index_scores/la.csv": "401a26c28161ec11ee762cabb5b9bf7f10d0243d2dee3d0aec42b6fcf10d4b4f",
+    "index_scores/mca.csv": "e7a506ae210b8182155fc43b5f54f7235e918ad0d515763e45adc0dec712f600",
+    "index_scores/itl3.csv": "d3536d52eb8bdce390f7924d7a9a4442f49e1033383343b66d5338267fb9b78c",
+    "index_scores/itl1.csv": "84f8230c685098123058f0c9347d5996228304a607ec0a352ccf4250e299dfd8",
+    "qa/pca_weights.csv": "56ab7780cd5b3dd7449b8530491fa13f593123f5f2cc77e83b80ea0845e103fb",
+    "qa/correlation_screening_flags.csv": "6f70949e7451b14b010a11b4d81d9809a77bd3ea87e52881887212141d2af024"
+  },
+  "permission_status": "Hashes only. Input observations and fitted distributions are not supplied; separate authorised access is required.",
+  "indicator_panel_sha256": "ce5c132c6884fff5ae074f33f324581527345426a7f9570e3d63b053959534c0"
+}

@@ -1,0 +1,104 @@
+{
+  "source": "business_2017",
+  "rows": 361,
+  "columns": [
+    "lad_code",
+    "year",
+    "count_active_business",
+    "source_lad_codes",
+    "source_vintage"
+  ],
+  "sha256": "e3fa507d68f1fe84a0d174da51b902bb28c20b8d569835abfa6f3ced4eb1ece4",
+  "data_kind": "observed",
+  "input_path": "ons_sources/business_demography_active_business_2017_2023_lad.csv",
+  "validation": {
+    "valid_schema": true,
+    "source": "business_2017",
+    "rows": 361,
+    "verification": "Single-table schema only. Counting-unit declarations, source semantics, geography and cross-table coverage still require full validate; this does not establish reproduction."
+  },
+  "provenance": {
+    "parser": "smc_index.source_parsers / business_2017",
+    "official_sources": {
+      "business_2017": {
+        "id": "business_2017",
+        "url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current/previous/v5/businessdemographyexceltables2017.xlsx",
+        "filename": "business_2017.xlsx",
+        "vintage": "Business Demography 2017",
+        "profiles": [
+          "business_2017",
+          "business"
+        ],
+        "landing_page": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current",
+        "expected_sha256": "21b4e408dd3367d91777324ae8c58901a7c202864dea8b7ca61b1b85c885ba08",
+        "final_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current/previous/v5/businessdemographyexceltables2017.xlsx",
+        "retrieved_at_utc": "2026-11-22T09:45:28.332667+00:00",
+        "bytes": 965458,
+        "sha256": "21b4e408dd3367d91777324ae8c58901a7c202864dea8b7ca61b1b85c885ba08",
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=utf-8"
+      },
+      "code_history_2023": {
+        "id": "code_history_2023",
+        "url": "https://www.arcgis.com/sharing/rest/content/items/3acc892515aa49a8885c2deb734ebd3d/data",
+        "filename": "code_history_2023.zip",
+        "vintage": "ONS Code History Database December 2023",
+        "profiles": [
+          "geography",
+          "business",
+          "business_2017"
+        ],
+        "landing_page": "https://www.arcgis.com/home/item.html?id=3acc892515aa49a8885c2deb734ebd3d",
+        "expected_sha256": "3dee2254ad7ccd4583b3fde832afcd7d40ae092929d5cc612fc01f3e5e727694",
+        "final_url": "https://www.arcgis.com/sharing/rest/content/items/3acc892515aa49a8885c2deb734ebd3d/data",
+        "retrieved_at_utc": "2026-11-22T09:46:16.314392+00:00",
+        "bytes": 33308511,
+        "sha256": "3dee2254ad7ccd4583b3fde832afcd7d40ae092929d5cc612fc01f3e5e727694",
+        "content_type": "application/zip"
+      },
+      "itl_2023": {
+        "id": "itl_2023",
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD23_LAU121_ITL321_ITL221_ITL121_UK_LU/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=json",
+        "filename": "itl_2023.json",
+        "vintage": "2023 LAD / 2021 ITL",
+        "profiles": [
+          "geography",
+          "business",
+          "business_2017",
+          "productivity",
+          "earnings",
+          "population",
+          "migration",
+          "housing"
+        ],
+        "landing_page": "https://www.arcgis.com/home/item.html?id=02b4942973374f039ec1d2e7d35c16a9",
+        "arcgis_item_id": "02b4942973374f039ec1d2e7d35c16a9",
+        "expected_sha256": "473cb9bec3af59c8d5266fda7a6e4255986dfc4be9d5f739af98ff9a5bd6a07f",
+        "final_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD23_LAU121_ITL321_ITL221_ITL121_UK_LU/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=json",
+        "retrieved_at_utc": "2026-11-22T09:45:42.848722+00:00",
+        "bytes": 110650,
+        "sha256": "473cb9bec3af59c8d5266fda7a6e4255986dfc4be9d5f739af98ff9a5bd6a07f",
+        "content_type": "application/json; charset=utf-8"
+      },
+      "business_2021": {
+        "id": "business_2021",
+        "url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current/previous/v15/businessdemographyexceltables2021.xlsx",
+        "filename": "business_2021.xlsx",
+        "vintage": "Business Demography 2021",
+        "profiles": [
+          "business"
+        ],
+        "landing_page": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current",
+        "expected_sha256": "bd2e603d1c850a9a1b634e2253ed62346d0cb76f314b9f3cf8c45ab96e2523e1",
+        "final_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current/previous/v15/businessdemographyexceltables2021.xlsx",
+        "retrieved_at_utc": "2026-11-22T09:45:42.029591+00:00",
+        "bytes": 29546205,
+        "sha256": "bd2e603d1c850a9a1b634e2253ed62346d0cb76f314b9f3cf8c45ab96e2523e1",
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=utf-8"
+      }
+    },
+    "rules": "Table 3.1b (2017). Complete additive predecessors only; refuse split allocations. Explicit later-vintage recast for unresolved splits: True.",
+    "benchmark_observations_used": false
+  },
+  "status": "Prepared official-source input for public release; distinct from original accepted historical data",
+  "raw_archive_note": "Original source downloads are archived separately, identified by their recorded URLs and checksums; raw workbooks are not bundled."
+}

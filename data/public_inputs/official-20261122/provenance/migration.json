@@ -1,0 +1,82 @@
+{
+  "source": "migration",
+  "rows": 4693,
+  "columns": [
+    "lad_code",
+    "lad_name",
+    "country",
+    "year",
+    "population",
+    "births",
+    "deaths",
+    "natural_change",
+    "internal_in",
+    "internal_out",
+    "internal_net",
+    "international_in",
+    "international_out",
+    "international_net",
+    "other_change"
+  ],
+  "sha256": "9483be5ab700c9b4408618de0ee658bb8a3d19c7ecca497e44a7165daa00880f",
+  "data_kind": "observed",
+  "input_path": "ons_sources/mye_components_uk_2011_2024.csv",
+  "validation": {
+    "valid_schema": true,
+    "source": "migration",
+    "rows": 4693,
+    "verification": "Single-table schema only. Counting-unit declarations, source semantics, geography and cross-table coverage still require full validate; this does not establish reproduction."
+  },
+  "provenance": {
+    "parser": "smc_index.source_parsers / migration",
+    "official_sources": {
+      "mye_2011_2024": {
+        "id": "mye_2011_2024",
+        "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland/mid2011tomid2024/myebtablesuk20112024.xlsx",
+        "filename": "mye_2011_2024.xlsx",
+        "vintage": "26 September 2025; mid-2011 to mid-2024",
+        "profiles": [
+          "population",
+          "migration",
+          "business"
+        ],
+        "landing_page": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland",
+        "expected_sha256": "321f27261c9cf110ea44ca10d198580ec3969bc1171c780cba5596184df9b04d",
+        "archive_status": "No matching archived release URL verified on 22 November 2026; preserve original downloads and require the unchanged SHA-256.",
+        "final_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland/mid2011tomid2024/myebtablesuk20112024.xlsx",
+        "retrieved_at_utc": "2026-11-22T09:46:02.928180+00:00",
+        "bytes": 47036552,
+        "sha256": "321f27261c9cf110ea44ca10d198580ec3969bc1171c780cba5596184df9b04d",
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=utf-8"
+      },
+      "itl_2023": {
+        "id": "itl_2023",
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD23_LAU121_ITL321_ITL221_ITL121_UK_LU/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=json",
+        "filename": "itl_2023.json",
+        "vintage": "2023 LAD / 2021 ITL",
+        "profiles": [
+          "geography",
+          "business",
+          "business_2017",
+          "productivity",
+          "earnings",
+          "population",
+          "migration",
+          "housing"
+        ],
+        "landing_page": "https://www.arcgis.com/home/item.html?id=02b4942973374f039ec1d2e7d35c16a9",
+        "arcgis_item_id": "02b4942973374f039ec1d2e7d35c16a9",
+        "expected_sha256": "473cb9bec3af59c8d5266fda7a6e4255986dfc4be9d5f739af98ff9a5bd6a07f",
+        "final_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD23_LAU121_ITL321_ITL221_ITL121_UK_LU/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=json",
+        "retrieved_at_utc": "2026-11-22T09:45:42.848722+00:00",
+        "bytes": 110650,
+        "sha256": "473cb9bec3af59c8d5266fda7a6e4255986dfc4be9d5f739af98ff9a5bd6a07f",
+        "content_type": "application/json; charset=utf-8"
+      }
+    },
+    "rules": "MYEB3, row 2 headers, LAD23. Population 2011-2024 all ages only; migration 2012-2024, signed net flows. December dates label source years.",
+    "benchmark_observations_used": false
+  },
+  "status": "Prepared official-source input for public release; distinct from original accepted historical data",
+  "raw_archive_note": "Original source downloads are archived separately, identified by their recorded URLs and checksums; raw workbooks are not bundled."
+}
