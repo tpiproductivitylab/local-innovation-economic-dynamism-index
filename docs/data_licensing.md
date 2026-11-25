@@ -2,7 +2,7 @@
 
 ## Software and contributors
 
-MIT is the proposed licence for the software and fabricated synthetic examples. Copyright ownership is expected to remain with The Productivity Institute. Both arrangements are subject to institutional confirmation; [LICENSE](../LICENSE) records proposed terms and does not grant an operative software licence. [Authors](../AUTHORS.md) records the developers, current maintainer and institutional affiliation. Source data retain their separate terms below.
+The code is owned by **The University of Manchester**. **TPI Data Lab** remains the research team responsible for the project. MIT remains the proposed licence for the software and fabricated synthetic examples, subject to the required institutional approval; [LICENSE](../LICENSE) records proposed terms and does not grant an operative software licence. The corrected copyright notice and proposed licence text require institutional review before public release. [Authors](../AUTHORS.md) records developers Alfonso Silva-Ruiz and Ming-Wei Hsu, current maintainer Ming-Wei Hsu and the institutional affiliation. Source data retain their separate terms below.
 
 Dependencies retain their own licences and notices; see [third-party notices](../THIRD_PARTY_NOTICES.md). No dependency binaries are bundled. Software terms are separate from source-data terms.
 
@@ -30,13 +30,14 @@ Both geographical lookups are included unchanged for private release-candidate r
 
 William Sarsfield supplied the updated membership mapping on **8 September 2026**, including Sheffield and Barnsley codes. The packaged 2025 lookup is byte-identical to that mapping; [geographical provenance](input_preparation.md#geographical-provenance) records the checksum and distinguishes it from the separate 2023 LAD / 2021 ITL dictionary. Exact original official download versions are not recorded in this repository. No private correspondence is included.
 
-The current best-supported source identifications are the following ONS products. These are **probable sources, subject to William's confirmation**, rather than a confirmed account of his preparation process:
+William has confirmed the following ONS Open Geography Portal products as the original sources for the supplied 2025 membership mapping:
 
-- [April 2025 LAD to January 2025 LAU1/ITL lookup](https://www.data.gov.uk/dataset/290ca0ac-dc62-4b9a-a5f3-6065e46d7138/local-authority-district-april-2025-to-lau1-to-itl3-to-itl2-to-itl1-january-2025-lookup-in-the-): probable ITL source for the supplied 2025 memberships.
-- [May 2025 LAD to Combined Authority lookup](https://www.data.gov.uk/dataset/b41b9490-ff42-42e6-a12d-60bc4672c10f/local-authority-district-to-combined-authority-may-2025-lookup-in-en): probable combined-authority source for that mapping.
-- [April 2023 LAD to January 2021 LAU1/ITL lookup](https://www.data.gov.uk/dataset/e3a0a920-d0e0-49c0-b030-9db882eca78f/local-authority-district-april-2023-to-lau1-to-itl3-to-itl2-to-itl1-january-2021-lookup-in-the-): possible historical source for the older dictionary.
+- [Local Authority District (April 2025) to LAU1 to ITL3 to ITL2 to ITL1 (January 2025) Lookup in the UK](https://geoportal.statistics.gov.uk/datasets/6b9e75300d464335a4164b3da52f5ba1/explore): the ITL source.
+- [Local Authority District to Combined Authority (May 2025) Lookup in EN](https://geoportal.statistics.gov.uk/datasets/ba77701e67bd4f3e80a97fb9a5fd4885/explore): the combined-authority source.
 
-For covered ONS material: **Source: Office for National Statistics. Contains public sector information licensed under the Open Government Licence v3.0.** Apply the [ONS terms](https://www.ons.gov.uk/help/terms-conditions) and each dataset's individual terms and exceptions; the catalogue entries do not specify a dataset licence. These references do not establish the exact downloaded editions or project transformations. Update the source identifications if William confirms different products.
+The [April 2023 LAD to January 2021 LAU1/ITL lookup](https://www.data.gov.uk/dataset/e3a0a920-d0e0-49c0-b030-9db882eca78f/local-authority-district-april-2023-to-lau1-to-itl3-to-itl2-to-itl1-january-2021-lookup-in-the-) remains a possible historical source for the separate older dictionary. Its origin is not established by confirmation of the two 2025 products. Exact original download snapshots and preparation steps remain undocumented.
+
+For covered ONS lookup material: **Source: Office for National Statistics licensed under the Open Government Licence v.3.0.** Both Geoportal records refer to the [ONS geography licensing guidance](https://www.ons.gov.uk/methodology/geography/licences). Retain applicable dataset terms and exceptions. Source identification does not itself confirm institutional approval for public redistribution of the project-prepared files.
 
 ## Separately supplied material
 
@@ -53,4 +54,4 @@ The [hybrid demonstration](reproduction.md#hybrid-demonstration) supplies entire
 
 ## Release scope
 
-This release candidate is intended for a private repository. Public release awaits final ownership, software licensing and data redistribution confirmations. The documented source terms do not establish institutional approval or additional third-party permissions, and do not extend to the excluded inputs, controlled fitted distributions or future source downloads. Retain the source acknowledgements and applicable licence notices when reusing or distributing the material.
+This release candidate is intended for a private repository. Code ownership is confirmed as The University of Manchester; public release still awaits the required software licensing and data redistribution confirmations. The documented source terms do not establish institutional approval or additional third-party permissions, and do not extend to the excluded inputs, controlled fitted distributions or future source downloads. Retain the source acknowledgements and applicable licence notices when reusing or distributing the material.

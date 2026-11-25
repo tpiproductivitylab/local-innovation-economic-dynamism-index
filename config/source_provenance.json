@@ -67,5 +67,7 @@
   "hash_convention": "Source hashes identify upstream UTF-8 content with CRLF normalised to LF. Current package byte hashes are recorded in release_allowlist.json.",
   "accepted_release_manifest": "smc_index/resources/releases/accepted-2020-2023.json",
   "data_provenance_manifest": "data/public_inputs/official-20261122/input_manifest.json",
-  "permissions": "The proposed MIT software licence, expected copyright ownership of The Productivity Institute and public redistribution of the eleven-table bundle remain subject to final confirmation. Source-data terms and attribution are documented separately in docs/data_licensing.md."
+  "permissions": "The code is owned by The University of Manchester. TPI Data Lab remains the responsible research team. MIT remains the proposed open-source licence, subject to the required institutional approval; the corrected copyright notice and proposed licence text require review before public release. Public redistribution of the eleven-table bundle remains subject to final confirmation. Source-data terms and attribution are documented separately in docs/data_licensing.md.",
+  "code_owner": "The University of Manchester",
+  "research_team": "TPI Data Lab"
 }

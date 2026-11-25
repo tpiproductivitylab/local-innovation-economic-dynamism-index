@@ -186,21 +186,21 @@
       "provenance_file": "provenance/geography.json",
       "table_sha256": "7d5c12437bcf75e901ca5b735eecbe21349f9c3c6520b9840e23a43812370453",
       "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
-      "provenance_sha256": "7ae0ed9262e6114672a6666aa66d130fcd586c1b29686b3540a00decb7c829c3"
+      "provenance_sha256": "9f03e31d9fad7434eb38909b2d6aa8c5045c17f3d4e5653948ec5d877fe0d200"
     },
     "memberships": {
       "counting_unit": "geographic_membership",
       "year_basis": "lookup_vintage_2025",
       "geography": "2025_membership_to_internal_LAD_bridge",
       "data_kind": "observed",
-      "source_vintage": "2025 LAD/ITL/MCA memberships, retained exactly as supplied; exact original official download version not recorded",
+      "source_vintage": "2025 LAD/ITL/MCA memberships, retained exactly as supplied; original ONS Geoportal source products confirmed by William Sarsfield, exact downloaded snapshots not recorded",
       "coverage": "complete_for_declared_domain",
       "column_units": {},
       "preparation_evidence": "provenance/memberships.json; unchanged file supplied by William Sarsfield, email 8 September 2026, filename itlmapping.csv",
       "provenance_file": "provenance/memberships.json",
       "table_sha256": "1e67b6b73dd6cd096ef14a36b63e9051e8270db60f06b5f69a017514cf8e2397",
       "redistribution": "Included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. See docs/data_licensing.md.",
-      "provenance_sha256": "8f7b226c643657667c54156a2f3c177af148e91aeca5fda6f441c5fc6a6bbbf1"
+      "provenance_sha256": "7416316ce69e30cbe951a3f195296a83b578dfd808087a76c2016764b6e76d37"
     }
   }
 }

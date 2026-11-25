@@ -251,7 +251,7 @@
         "migration",
         "housing"
       ],
-      "landing_page": "https://www.arcgis.com/home/item.html?id=6b9e75300d464335a4164b3da52f5ba1",
+      "landing_page": "https://geoportal.statistics.gov.uk/datasets/6b9e75300d464335a4164b3da52f5ba1/explore",
       "arcgis_item_id": "6b9e75300d464335a4164b3da52f5ba1",
       "expected_sha256": "ad6090e2b7538ba9488c9a988089cdfbcb00f9d03bd62d66f99ae9e05f685084"
     },
@@ -263,7 +263,7 @@
       "profiles": [
         "geography"
       ],
-      "landing_page": "https://www.arcgis.com/home/item.html?id=6b9e75300d464335a4164b3da52f5ba1",
+      "landing_page": "https://geoportal.statistics.gov.uk/datasets/6b9e75300d464335a4164b3da52f5ba1/explore",
       "expected_sha256": "0af0f3cb51e5bcc3cdff1d1b24d6bdf6fd487b55fdcc19cacee3c6df9b9add50"
     },
     {
@@ -281,7 +281,7 @@
         "migration",
         "housing"
       ],
-      "landing_page": "https://www.arcgis.com/home/item.html?id=ba77701e67bd4f3e80a97fb9a5fd4885",
+      "landing_page": "https://geoportal.statistics.gov.uk/datasets/ba77701e67bd4f3e80a97fb9a5fd4885/explore",
       "arcgis_item_id": "ba77701e67bd4f3e80a97fb9a5fd4885",
       "expected_sha256": "d11d58d3903ea6554a5a5efab50effe0c57faa4a17c32aca35d868f85992d478"
     },
@@ -293,7 +293,7 @@
       "profiles": [
         "geography"
       ],
-      "landing_page": "https://www.arcgis.com/home/item.html?id=ba77701e67bd4f3e80a97fb9a5fd4885",
+      "landing_page": "https://geoportal.statistics.gov.uk/datasets/ba77701e67bd4f3e80a97fb9a5fd4885/explore",
       "expected_sha256": "4615aa42dfc0fa5642dbadaea3a58c50224426ec0855070e74627484c8573bfa"
     },
     {

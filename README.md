@@ -37,6 +37,8 @@ Results appear in `runs/hybrid-demo-01/HYBRID_DEMONSTRATION_RESULTS/`. CSVs carr
 
 The sole public input bundle is [data/public_inputs/official-20261122](data/public_inputs/official-20261122/). It contains nine official-source statistical tables and two project-supplied geographical lookups, with table hashes and provenance in [input_manifest.json](data/public_inputs/official-20261122/input_manifest.json).
 
+William Sarsfield has confirmed the original ONS sources for the supplied 2025 membership mapping: the [April 2025 LAD / January 2025 ITL lookup](https://geoportal.statistics.gov.uk/datasets/6b9e75300d464335a4164b3da52f5ba1/explore) and [May 2025 LAD / Combined Authority lookup](https://geoportal.statistics.gov.uk/datasets/ba77701e67bd4f3e80a97fb9a5fd4885/explore).
+
 Check the eleven included tables:
 
 ```powershell
@@ -77,7 +79,7 @@ The machine-readable [input contracts](smc_index/resources/input_contracts.json)
 
 ## Licensing and checks
 
-MIT is the [proposed software licence](LICENSE), with copyright ownership expected to remain with The Productivity Institute. Both arrangements are subject to institutional confirmation. The eleven-table package is included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. ONS, Nomis and NISRA source terms, geographical lookup provenance and attribution are recorded in the licensing guide.
+The code is owned by **The University of Manchester**. **TPI Data Lab** remains the research team responsible for the project. MIT is the [proposed software licence](LICENSE), subject to the required institutional approval; the corrected copyright notice and proposed licence text require review before public release. The eleven-table package is included for private release-candidate review; public redistribution remains subject to final source-data and institutional confirmation. ONS, Nomis and NISRA source terms, geographical lookup provenance and attribution are recorded in the licensing guide.
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q tests
